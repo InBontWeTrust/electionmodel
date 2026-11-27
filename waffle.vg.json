@@ -6,6 +6,7 @@
   },
   "title": {
     "text": "Predicted Victorian Parliament Composition by Party",
+    "subtitle": "Range in Brackets",
     "fontSize": 18
   },
   "transform": [
@@ -75,8 +76,8 @@
         "orient": "top",
 
         "titleFontSize": 14,
-        "labelFontSize": 14,
-        "labelExpr": "datum.label === 'ALP' ? 'Labor: 18 seats' : datum.label === 'GRN' ? 'Greens: 7 seats' : datum.label === 'LNP' ? 'Liberal/National: 56 seats' : datum.label === 'ON' ? 'One Nation: 7 seats' : datum.label"
+        "labelFontSize": 11,
+        "labelExpr": "datum.label === 'ALP' ? 'Labor: 18 seats (9-31)' : datum.label === 'GRN' ? 'Greens: 7 seats (5-12)' : datum.label === 'LNP' ? 'Liberal/National: 56 seats (42-60)' : datum.label === 'ON' ? 'One Nation: 7 seats (1-25)' : datum.label"
       }
     },
     "tooltip": [
