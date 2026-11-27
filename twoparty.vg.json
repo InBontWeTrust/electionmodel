@@ -1,0 +1,173 @@
+
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "url": "https://raw.githubusercontent.com/InBontWeTrust/electionmodel/refs/heads/main/predictions.csv",
+    "format": {"type": "csv"}
+  },
+  "title": {
+    "text": "Most-Likely Two-Party-Preferred Vote by Electorate",
+    "fontSize": 18
+  },
+  "transform": [
+    {
+      "filter": "datum.Electorate != null && datum.Electorate != ''"
+    },
+    {
+      "fold": ["AfterPrefWin", "AfterPrefLose"],
+      "as": ["Side", "Probability"]
+    },
+    {
+      "calculate": "toNumber(datum.Probability)",
+      "as": "Probability"
+    },
+    {
+      "calculate": "datum.Side === 'AfterPrefWin' ? datum.WinningParty : datum.LosingParty",
+      "as": "Party"
+    },
+    {
+      "calculate": "datum.Side === 'AfterPrefWin' ? datum['Winning Candidate'] : datum['Losing Candidate']",
+      "as": "Candidate"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "sum",
+          "field": "Probability",
+          "as": "TotalProbability"
+        }
+      ],
+      "groupby": ["Electorate"]
+    },
+    {
+      "filter": "isValid(datum.Probability) && datum.TotalProbability > 0"
+    },
+    {
+      "calculate": "datum.Side === 'AfterPrefWin' ? 0 : toNumber(datum.AfterPrefWin) / datum.TotalProbability",
+      "as": "SegmentStart"
+    },
+    {
+      "calculate": "datum.Side === 'AfterPrefWin' ? toNumber(datum.AfterPrefWin) / datum.TotalProbability : 1",
+      "as": "SegmentEnd"
+    },
+    {
+      "calculate": "(datum.SegmentStart + datum.SegmentEnd) / 2",
+      "as": "LabelPosition"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "stroke": "white",
+        "strokeWidth": 0.5
+      },
+      "encoding": {
+        "y": {
+          "field": "Electorate",
+          "type": "nominal",
+          "sort": "ascending",
+          "axis": {
+            "title": null,
+            "labelLimit": 150
+          }
+        },
+        "x": {
+          "field": "SegmentStart",
+          "type": "quantitative",
+          "scale": {"domain": [0, 1]},
+          "axis": {
+            "title": "Two-party-preferred vote (%)",
+            "format": ".0%",
+            "values": [0, 0.2, 0.4, 0.6, 0.8, 1]
+          }
+        },
+        "x2": {
+          "field": "SegmentEnd"
+        },
+        "color": {
+          "field": "Party",
+          "type": "nominal",
+          "scale": {
+            "domain": ["ALP", "GRN", "LNP", "ON", "OTHT"],
+            "range": [
+              "#d73027",
+              "#1a9850",
+              "#4575b4",
+              "#fdae61",
+              "#999999",
+              "#666666"
+            ]
+          },
+          "legend": {
+            "title": "Party",
+            "orient": "top"
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Electorate",
+            "type": "nominal",
+            "title": "Electorate"
+          },
+          {
+            "field": "Candidate",
+            "type": "nominal",
+            "title": "Candidate"
+          },
+          {
+            "field": "Party",
+            "type": "nominal",
+            "title": "Party"
+          },
+          {
+            "field": "Probability",
+            "type": "quantitative",
+            "title": "Original probability"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.Side === 'AfterPrefWin' || datum.Side === 'AfterPrefLose'"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "align": "center",
+        "baseline": "middle",
+        "fontSize": 9,
+        "fontWeight": "bold",
+        "color": "white",
+        "limit": 110
+      },
+      "encoding": {
+        "y": {
+          "field": "Electorate",
+          "type": "nominal",
+          "sort": "ascending"
+        },
+        "x": {
+          "field": "LabelPosition",
+          "type": "quantitative",
+          "scale": {"domain": [0, 1]}
+        },
+        "text": {
+          "field": "Candidate",
+          "type": "nominal"
+        }
+      }
+    }
+  ],
+  "width": "container",
+  "height": {
+    "step": 22
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}

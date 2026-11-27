@@ -1,0 +1,96 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "url": "https://raw.githubusercontent.com/InBontWeTrust/electionmodel/refs/heads/main/predictions.csv",
+    "format": {"type": "csv"}
+  },
+  "title": {
+    "text": "Predicted Victorian Parliament Composition by Party",
+    "fontSize": 18
+  },
+  "transform": [
+    {
+      "filter": "datum.Electorate != null && datum.Electorate != '' && datum.ProbWinParty != null && datum.ProbWinParty != ''"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "count",
+          "as": "PartySeats"
+        }
+      ],
+      "groupby": ["ProbWinParty"]
+    },
+    {
+      "window": [
+        {
+          "op": "row_number",
+          "as": "Tile"
+        }
+      ],
+      "sort": [
+        {"field": "ProbWinParty", "order": "ascending"},
+        {"field": "Electorate", "order": "ascending"}
+      ]
+    },
+    {
+      "calculate": "(datum.Tile - 1) % 4",
+      "as": "Column"
+    },
+    {
+      "calculate": "floor((datum.Tile - 1) / 4)",
+      "as": "Row"
+    }
+  ],
+  "mark": {
+    "type": "rect",
+    "stroke": "white",
+    "strokeWidth": 2,
+    "cornerRadius": 3
+  },
+  "encoding": {
+    "x": {
+      "field": "Row",
+      "type": "ordinal",
+      "sort": "ascending",
+      "axis": null,
+      "scale": {"paddingInner": 0.08}
+    },
+    "y": {
+      "field": "Column",
+      "type": "ordinal",
+      "sort": "ascending",
+      "axis": null,
+      "scale": {"paddingInner": 0.08}
+    },
+    "color": {
+      "field": "ProbWinParty",
+      "type": "nominal",
+      "scale": {
+        "domain": ["ALP", "GRN", "LNP", "ON"],
+        "range": ["#d73027", "#1a9850", "#4575b4", "#fdae61"]
+      },
+      "legend": {
+        "title": "Party",
+        "orient": "top",
+
+        "titleFontSize": 14,
+        "labelFontSize": 14,
+        "labelExpr": "datum.label === 'ALP' ? 'Labor: 18 seats' : datum.label === 'GRN' ? 'Greens: 7 seats' : datum.label === 'LNP' ? 'Liberal/National: 56 seats' : datum.label === 'ON' ? 'One Nation: 7 seats' : datum.label"
+      }
+    },
+    "tooltip": [
+
+      {
+        "field": "PartySeats",
+        "type": "quantitative",
+        "title": "Seats for party"
+      }
+    ]
+  },
+  "width": "container",
+  "height": 180,
+  "config": {
+    "view": {"stroke": null}
+  }
+}

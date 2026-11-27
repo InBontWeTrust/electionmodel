@@ -28,7 +28,7 @@ h2 {
     text-align: center;
     color: #527298;
     font-size: 30px;
-    font-family: "Roboto Mono", system-ui;
+    font-family: "montserrat", system-ui;
     background-color: white;
 }
 
@@ -36,17 +36,18 @@ h4 {
     text-align: center;
     color: #527298;
     font-size: 14px;
-    font-family: "Roboto Mono", "sans-serif";
+    font-family: "montserrat", "sans-serif";
 }
 
 
 p {
     color: #527298;
-    font-size: 12px;
+    font-size: 30px;
     padding: 10px;
     padding-left: 20px;
     padding-right: 20px;
-    font-family: "Roboto Mono", system-ui;
+    font-family: "montserrat", system-ui;
+
 }
 
 
@@ -64,8 +65,11 @@ p {
 
 #header-content p {
 	color: white;
-    font-size: 14px;
-	padding: 30px;
+    font-size: 20px;
+	padding: 10px;
+    text-align: center;
+    padding-left: 20px;
+    padding-right: 20px;
 	
 }
 
@@ -89,4 +93,8 @@ a {
 
 #data p {
     padding-bottom: 0px;
+}
+
+div {
+    padding-top: 10px;
 }

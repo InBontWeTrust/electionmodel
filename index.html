@@ -20,6 +20,8 @@
 
 
 </head>
+
+
 <body>
 
   <div class="pure-g" id="header">
@@ -30,12 +32,14 @@
   </div>
   <div class="pure-g" id="header-content">
     <div class="pure-u-1-1" id="header-para">
-      <p>Data has been described as the "currency of the 21st century." As more of our personal information becomes digitised, the need for our data to be respected and protected has become increasingly critical. Throughout this visualisation, examine the legal protections in place to protect data privacy in Australia and in Europe, consider enforcement measures taken for privacy breaches and explore how the Australian public's view on data privacy has evolved over time.</p>
+      <p>This model predicts the composition of the Victorian Parliament based on current polling data and demographic trends, applying state-wide swings to individual electorates based on 2022 results or projected results when a party did not run.</p>
     </div>
     <div class="pure-u-1-2">
       
     </div>
   </div>
+
+  <div class="pure-u-1-1" id="waffle"></div>
 
   </div>
   <div class="pure-g">
@@ -49,9 +53,22 @@
   </div>
 
   
+  </div>
+  <div class="pure-g">
+    <div class="pure-u-1-1" id="percent"></div>
+    
+  </div>
 
+  
 
-  <div class="pure-u-1-1" id="percent"></div>
+  
+
+  </div>
+  <div class="pure-g">
+    <div class="pure-u-1-1" id="twopp"></div>
+    
+  </div>
+  
 
   
 
@@ -65,19 +82,30 @@
 <script type="text/javascript">
 
   var spec1 = "map.vg.json";
-  vegaEmbed('#vic', spec1).then(function(result) {
+  vegaEmbed('#vic', spec1, { actions: false }).then(function(result) {
     // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
   }).catch(console.error);
 
   var spec2 = "mapzoomed.vg.json";
-  vegaEmbed('#viczoom', spec2).then(function(result) {
+  vegaEmbed('#viczoom', spec2, { actions: false }).then(function(result) {
     // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
   }).catch(console.error);
 
   var spec3 = "tpp.vg.json";
-  vegaEmbed('#percent', spec3).then(function(result) {
+  vegaEmbed('#percent', spec3, { actions: false }).then(function(result) {
     // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
   }).catch(console.error);
+
+  var spec4 = "waffle.vg.json";
+  vegaEmbed('#waffle', spec4, { actions: false }).then(function(result) {
+    // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+  }).catch(console.error);
+
+  var spec5 = "twoparty.vg.json";
+  vegaEmbed('#twopp', spec5, { actions: false }).then(function(result) {
+    // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+  }).catch(console.error);
+
 
   
 

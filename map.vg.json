@@ -5,6 +5,7 @@
   "height": 400,
   "title": {
     "text": "Predicted Victorian State Election Map 2026",
+    "subtitle": "Darker shading indicates higher probability of winning for the predicted party",
     "fontSize": 18
   },
   "data": {
