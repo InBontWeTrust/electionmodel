@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Import Vega & Vega-Lite (does not have to be from CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/vega@5.22.1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5.5.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6.21.0"></script>
+  
+  <!-- CSS file -->
+  <link rel="stylesheet" href="https://unpkg.com/purecss@2.0.6/build/pure-min.css" integrity="sha384-Uu6IeWbM+gzNVXJcM9XV3SohHtmWE+3VGi496jvgX1jyvDTXfdK+rfZc8C1Aehk5" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://unpkg.com/purecss@2.0.6/build/grids-responsive-min.css" />
+
+
+  <link rel="stylesheet" type="text/css" href="styles.css" media="all">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  
+
+
+</head>
+<body>
+
+  <div class="pure-g" id="header">
+    <div class="pure-u-1 bitcount-single-header" id="header-title">
+      <h1>2026 Victorian State Election Modelling Predictions</h1>
+    </div>
+    
+  </div>
+  <div class="pure-g" id="header-content">
+    <div class="pure-u-1-1" id="header-para">
+      <p>Data has been described as the "currency of the 21st century." As more of our personal information becomes digitised, the need for our data to be respected and protected has become increasingly critical. Throughout this visualisation, examine the legal protections in place to protect data privacy in Australia and in Europe, consider enforcement measures taken for privacy breaches and explore how the Australian public's view on data privacy has evolved over time.</p>
+    </div>
+    <div class="pure-u-1-2">
+      
+    </div>
+  </div>
+
+  </div>
+  <div class="pure-g">
+    <div class="pure-u-1-2" id="vic">
+      
+    </div>
+    <div class="pure-u-1-2" id="viczoom">
+      
+    </div>
+    
+  </div>
+
+  
+
+
+  <div class="pure-u-1-1" id="percent"></div>
+
+  
+
+  
+
+</div>
+
+
+
+
+<script type="text/javascript">
+
+  var spec1 = "map.vg.json";
+  vegaEmbed('#vic', spec1).then(function(result) {
+    // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+  }).catch(console.error);
+
+  var spec2 = "mapzoomed.vg.json";
+  vegaEmbed('#viczoom', spec2).then(function(result) {
+    // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+  }).catch(console.error);
+
+  var spec3 = "tpp.vg.json";
+  vegaEmbed('#percent', spec3).then(function(result) {
+    // Access the Vega view instance (https://vega.github.io/vega/docs/api/view/) as result.view
+  }).catch(console.error);
+
+  
+
+</script>
+
+</body>
+</html>

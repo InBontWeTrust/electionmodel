@@ -1,0 +1,162 @@
+
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": "container",
+  "height": 400,
+  "title": {
+    "text": "Melbourne Zoomed In",
+    "fontSize": 18
+  },
+  "data": {
+    "url": "https://raw.githubusercontent.com/InBontWeTrust/electionmodel/refs/heads/main/VIC_STATE_ELECTORAL.json",
+    "format": {
+      "type": "topojson",
+      "feature": "VIC_STATE_ELECTORAL_POLYGON_shp"
+    }
+  },
+  "transform": [
+    {
+      "lookup": "properties.SE_PID",
+      "from": {
+        "data": {
+          "url": "https://raw.githubusercontent.com/InBontWeTrust/electionmodel/refs/heads/main/electorate_mapping.csv",
+          "format": {"type": "csv"}
+        },
+        "key": "SE_PID",
+        "fields": ["Electorate"]
+      }
+    },
+    {
+      "lookup": "Electorate",
+      "from": {
+        "data": {
+          "url": "https://raw.githubusercontent.com/InBontWeTrust/electionmodel/refs/heads/main/predictions.csv",
+          "format": {"type": "csv"}
+        },
+        "key": "Electorate",
+        "fields": ["ProbWinParty", "MAX"]
+      }
+    }
+  ],
+  "projection": {
+    "type": "mercator",
+    "center": [144.9631, -37.9136],
+    "scale": 15000
+  },
+  "layer": [
+    {
+      "transform": [
+        {"filter": "datum.ProbWinParty === 'ALP'"}
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "white",
+        "strokeWidth": 0.1
+      },
+      "encoding": {
+        "color": {
+          "field": "MAX",
+          "type": "quantitative",
+          "scale": {
+            "domain": [0, 1],
+            "range": ["#fee5e5", "#990000"],
+            "clamp": true
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {"field": "Electorate", "type": "nominal", "title": "Electorate"},
+          {"field": "ProbWinParty", "type": "nominal", "title": "Winner"},
+          {"field": "MAX", "type": "quantitative", "title": "Win Probability", "format": ".0%"}
+        ]
+      }
+    },
+    {
+      "transform": [
+        {"filter": "datum.ProbWinParty === 'LNP'"}
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "white",
+        "strokeWidth": 0.1
+      },
+      "encoding": {
+        "color": {
+          "field": "MAX",
+          "type": "quantitative",
+          "scale": {
+            "domain": [0.3, 1],
+            "range": ["#deebf7", "#084594"],
+            "clamp": true
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {"field": "Electorate", "type": "nominal", "title": "Electorate"},
+          {"field": "ProbWinParty", "type": "nominal", "title": "Winner"},
+          {"field": "MAX", "type": "quantitative", "title": "Win Probability", "format": ".0%"}
+        ]
+      }
+    },
+    {
+      "transform": [
+        {"filter": "datum.ProbWinParty === 'GRN'"}
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "white",
+        "strokeWidth": 0.1
+      },
+      "encoding": {
+        "color": {
+          "field": "MAX",
+          "type": "quantitative",
+          "scale": {
+            "domain": [0.3, 1],
+            "range": ["#e5f5e0", "#006d2c"],
+            "clamp": true
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {"field": "Electorate", "type": "nominal", "title": "Electorate"},
+          {"field": "ProbWinParty", "type": "nominal", "title": "Winner"},
+          {"field": "MAX", "type": "quantitative", "title": "Win Probability", "format": ".0%"}
+        ]
+      }
+    },
+    {
+      "transform": [
+        {"filter": "datum.ProbWinParty === 'ON'"}
+      ],
+      "mark": {
+        "type": "geoshape",
+        "stroke": "white",
+        "strokeWidth": 0.1
+      },
+      "encoding": {
+        "color": {
+          "field": "MAX",
+          "type": "quantitative",
+          "scale": {
+            "domain": [0.3, 1],
+            "range": ["#fee6ce", "#a63603"],
+            "clamp": true
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {"field": "Electorate", "type": "nominal", "title": "Electorate"},
+          {"field": "ProbWinParty", "type": "nominal", "title": "Winner"},
+          {"field": "MAX", "type": "quantitative", "title": "Win Probability", "format": ".0%"}
+        ]
+      }
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "color": "independent"
+    }
+  }
+}
+

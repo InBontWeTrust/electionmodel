@@ -1,0 +1,99 @@
+
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "url": "https://raw.githubusercontent.com/InBontWeTrust/electionmodel/refs/heads/main/predictions.csv",
+    "format": {"type": "csv"}
+  },
+  "title": {
+    "text": "Probability of Winning by Electorate",
+    "fontSize": 18
+  },
+  
+  "transform": [
+    {
+      "filter": "datum.Electorate != null && datum.Electorate != ''"
+    },
+    {
+      "fold": ["ALP", "GRN", "LNP", "ON", "OTHERS"],
+      "as": ["Party", "Probability"]
+    },
+    {
+      "calculate": "toNumber(datum.Probability) * 100",
+      "as": "ProbabilityPercent"
+    }
+  ],
+  "mark": {
+    "type": "bar",
+    "stroke": "white",
+    "strokeWidth": 0.5
+  },
+  "encoding": {
+    "y": {
+      "field": "Electorate",
+      "type": "nominal",
+      "axis": {
+        "title": null,
+        "labelLimit": 160
+      }
+    },
+    "x": {
+      "field": "ProbabilityPercent",
+      "type": "quantitative",
+      "stack": "zero",
+      "scale": {
+        "domain": [0, 100]
+      },
+      "axis": {
+        "title": "Probability of winning (%)",
+        "format": ".0f",
+        "values": [0, 20, 40, 60, 80, 100]
+      }
+    },
+    "color": {
+      "field": "Party",
+      "type": "nominal",
+      "scale": {
+        "domain": ["ALP", "GRN", "LNP", "ON", "OTHERS"],
+        "range": [
+          "#a63603",
+          "#1a9850",
+          "#4575b4",
+          "orange",
+          "#999999"
+        ]
+      },
+      "legend": {
+        "title": "Party",
+        "orient": "top"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "Electorate",
+        "type": "nominal",
+        "title": "Electorate"
+      },
+      {
+        "field": "Party",
+        "type": "nominal",
+        "title": "Party"
+      },
+      {
+        "field": "ProbabilityPercent",
+        "type": "quantitative",
+        "title": "Win probability",
+        "format": ".1f"
+      }
+    ]
+  },
+  "width": "container",
+  "height": {
+    "step": 18
+  },
+  "config": {
+    "view": {
+      "stroke": null
+    }
+  }
+}
