@@ -30,7 +30,7 @@
           "format": {"type": "csv"}
         },
         "key": "Electorate",
-        "fields": ["ProbWinParty"]
+        "fields": ["ProbWinParty", "MAX"]
       }
     }
   ],
@@ -42,7 +42,7 @@
   "mark": {
     "type": "geoshape",
     "stroke": "white",
-    "strokeWidth": 0
+    "strokeWidth": 0.1
   },
   "encoding": {
     "color": {
@@ -50,14 +50,25 @@
       "type": "nominal",
       "scale": {
         "domain": ["ALP", "LNP", "GRN", "ON"],
-        "range": ["#E53333", "#1E90FF", "#00FF00", "#FFD700"]
+        "range": ["#E53333", "#1E90FF", "#00FF00", "orange"]
       },
+      
       "legend": {
         "title": "Party"
       }
     },
+    "opacity": {
+      "field": "MAX",
+      "type": "quantitative",
+      "scale": {
+        "domain": [0.3, 1],
+        "range": [0.4, 1]
+      }
+    },
     "tooltip": [
-
+      {"field": "Electorate", "type": "nominal", "title": "Electorate"},
+      {"field": "ProbWinParty", "type": "nominal", "title": "Predicted Winning Party"},
+      {"field": "MAX", "type": "quantitative", "title": "Winning Probability"}
     ]
   }
 }
