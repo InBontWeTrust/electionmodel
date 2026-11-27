@@ -1,0 +1,733 @@
+,Candidate,Incumbency,Party.name,Electorate,X,Candidate.name,Votes,ElectorateTotal,Percentage,PartyCode
+3,Mike Fuery,,Animal Justice Party,Benambra,NA,Mike Fuery,1170,43234,0.027062035,OTH
+4,Bonnie Dunn,,Animal Justice Party,Bendigo East,NA,Vyonne Mclelland-Howe,1574,47752,0.03296197,OTH
+5,Debra Tranter,,Animal Justice Party,Bendigo West,NA,Victoria Maxwell,1040,42649,0.024385097,OTH
+6,Rachel Unicomb,,Animal Justice Party,Broadmeadows,NA,Candace Feild,1030,38978,0.026425163,OTH
+7,India Rose,,Animal Justice Party,Brunswick,NA,Rachel Lamarche-Beauchesne,699,45178,0.015472132,OTH
+8,Chloe Nicolosi,,Animal Justice Party,Bundoora,NA,Bella Holgate,1231,42545,0.02893407,OTH
+9,Carolyn Moore,,Animal Justice Party,Carrum,NA,Taylor Macgregor Owen,1201,45469,0.0264136,OTH
+10,Chloe Bond,,Animal Justice Party,Eildon,NA,Chloe Bond,1340,44742,0.029949488,OTH
+11,Louise Brooksby,,Animal Justice Party,Eltham,NA,Catriona Marshall,995,45351,0.021939979,OTH
+12,Wendy Morrison,,Animal Justice Party,Eureka,NA,Wendy Morrison,1519,48544,0.0312912,OTH
+13,Karina Kelly,,Animal Justice Party,Euroa,NA,Elaine Haddock,1170,44673,0.026190316,OTH
+14,Jan Heald,,Animal Justice Party,Evelyn,NA,Jan Heald,1819,45919,0.039613232,OTH
+15,Julie Harman,,Animal Justice Party,Frankston,NA,Elizabeth Johnston,1365,42264,0.03229699,OTH
+16,Pippa Macpherson,,Animal Justice Party,Geelong,NA,Bob Motta,1465,46680,0.03138389,OTH
+17,Jessica McAuliffe,,Animal Justice Party,Gippsland South,NA,Helen Jeges,1350,44717,0.030189861,OTH
+18,Rosanna Furina,,Animal Justice Party,Greenvale,NA,Rosanna Furina,1295,41638,0.031101398,OTH
+19,Chloe Coulson,,Animal Justice Party,Hastings,NA,Tyson Jack,1736,43601,0.039815601,OTH
+20,Matthew Lynch,,Animal Justice Party,Kalkallo,NA,Frances Lowe,1466,43474,0.033721305,OTH
+21,Juliet Hales,,Animal Justice Party,Kew,NA,Ruby Schofield,507,44959,0.011276941,OTH
+22,Vasundhara Kandpal,,Animal Justice Party,Kororoit,NA,Katherine Divita,1242,44056,0.028191393,OTH
+23,Samantha Long,,Animal Justice Party,Lara,NA,Peter Kelly,1502,42189,0.035601697,OTH
+24,Shohre Mansouri Jajaee,,Animal Justice Party,Laverton,NA,Pouya Bagheri,694,40281,0.017228967,OTH
+25,Natalie Korinfsky,,Animal Justice Party,Macedon,NA,Iris Bergmann,1356,43563,0.031127333,OTH
+26,Naomi Jones,,Animal Justice Party,Melbourne,NA,Rabin Bangaar,701,44004,0.01593037,OTH
+27,Fiona Adin-James,,Animal Justice Party,Melton,NA,Fiona Adin-James,743,42335,0.01755049,OTH
+28,Vanessa Fries,,Animal Justice Party,Mildura,NA,Angylina Zayn,333,41236,0.008075468,OTH
+29,Eve Levens,,Animal Justice Party,Mill Park,NA,Marcia Simons,1833,40308,0.045474844,OTH
+30,Alyssa Wormald,,Animal Justice Party,Monbulk,NA,Leah Folloni,1739,43860,0.039648883,OTH
+31,Peita Collard,,Animal Justice Party,Murray Plains,NA,Glenys Leung,908,42826,0.021202074,OTH
+32,Tamara Champion,,Animal Justice Party,Nepean,NA,Pamela Engelander,720,43519,0.016544498,OTH
+33,Salomae Haselgrove,,Animal Justice Party,Niddrie,NA,Shannon Meilak,812,45005,0.01804244,OTH
+34,Sue Litchfield,,Animal Justice Party,Ovens Valley,NA,Aisha Slater,1009,42491,0.023746205,OTH
+35,Daniel O'Neill,,Animal Justice Party,Prahran,NA,Alice Le Huray,1263,40466,0.031211387,OTH
+36,Lyndon Walker,,Animal Justice Party,Ringwood,NA,Nick Rowe,1212,47429,0.025553986,OTH
+37,Faith Murphy-Ginger,,Animal Justice Party,Shepparton,NA,Katherine Taylor,515,43964,0.01171413,OTH
+38,Rohanna Mohr,,Animal Justice Party,Sunbury,NA,Rohanna Mohr,1537,40326,0.038114368,OTH
+39,Bruce Poon,,Animal Justice Party,Sydenham,NA,Karina Leung,1095,47256,0.023171661,OTH
+40,Maurita Rahn,,Animal Justice Party,Tarneit,NA,Maurita Rahn,843,41924,0.020107814,OTH
+41,Melissa Collins,,Animal Justice Party,Wendouree,NA,Bryn Hills,1602,44571,0.035942653,OTH
+42,Sinan Okatan,,Animal Justice Party,Yan Yean,NA,Ruth Parramore,1043,41894,0.024896167,OTH
+1,Karen Hyslop,,Australian Democrats,Lowan,NA,NA,NA,NA,0.035,OTH
+2,Jack Pead-Philipson,,Australian Democrats,Richmond,NA,NA,NA,NA,0.035,OTH
+43,Nina Taylor,Incumbent,Australian Labor Party - Victorian Branch,Albert Park,NA,Nina Taylor,14254,40506,0.351898484,ALP
+44,Matt Fregon,Incumbent,Australian Labor Party - Victorian Branch,Ashwood,NA,Matt Fregon,18014,46275,0.389281469,ALP
+45,Chris Buckingham,Open,Australian Labor Party - Victorian Branch,Bass,NA,Jordan Crugnale,13478,44539,0.302611195,ALP
+46,Julie Buxton,Open,Australian Labor Party - Victorian Branch,Bayswater,NA,Jackson Taylor,17609,45111,0.390348252,ALP
+47,Alison Marchant,Incumbent,Australian Labor Party - Victorian Branch,Bellarine,NA,Alison Marchant,20103,49309,0.407694336,ALP
+48,Ollie Young,,Australian Labor Party - Victorian Branch,Benambra,NA,Mark Tait,5375,43234,0.124323449,ALP
+49,Tim Rickwood,Open,Australian Labor Party - Victorian Branch,Bendigo East,NA,Jacinta Allan,22010,47752,0.460923103,ALP
+50,Brenton Baldwin,Open,Australian Labor Party - Victorian Branch,Bendigo West,NA,Maree Edwards,18704,42649,0.43855659,ALP
+51,Nick Staikos,Incumbent,Australian Labor Party - Victorian Branch,Bentleigh,NA,Nick Staikos,20656,46528,0.44394773,ALP
+52,Rana Khan,,Australian Labor Party - Victorian Branch,Berwick,NA,Malik Zaveer,15874,46164,0.343861017,ALP
+53,Paul Hamer,Incumbent,Australian Labor Party - Victorian Branch,Box Hill,NA,Paul Hamer,18340,45991,0.398773673,ALP
+54,Bridget Mullahy,,Australian Labor Party - Victorian Branch,Brighton,NA,Louise Crawford,10164,42982,0.236471081,ALP
+55,Kathleen Matthews-Ward,Incumbent,Australian Labor Party - Victorian Branch,Broadmeadows,NA,Kathleen Matthews-Ward,15899,38978,0.407896762,ALP
+56,Gabe Steger,,Australian Labor Party - Victorian Branch,Brunswick,NA,Mike Williams,12392,45178,0.274292797,ALP
+57,Tim Dale,,Australian Labor Party - Victorian Branch,Bulleen,NA,Ian Rogers,14052,45285,0.310301424,ALP
+58,Colin Brooks,Incumbent,Australian Labor Party - Victorian Branch,Bundoora,NA,Colin Brooks,19288,42545,0.453355271,ALP
+59,Sonya Kilkenny,Incumbent,Australian Labor Party - Victorian Branch,Carrum,NA,Sonya Kilkenny,21586,45469,0.474741032,ALP
+60,Mikaela Stafrace,,Australian Labor Party - Victorian Branch,Caulfield,NA,Lior Harel,11301,42057,0.268706755,ALP
+61,Meng Heang Tak,Incumbent,Australian Labor Party - Victorian Branch,Clarinda,NA,Meng Heang Tak,18441,43041,0.428451941,ALP
+62,Pauline Richards,Incumbent,Australian Labor Party - Victorian Branch,Cranbourne,NA,Pauline Richards,18853,44056,0.427932631,ALP
+63,Richard Farr,,Australian Labor Party - Victorian Branch,Croydon,NA,Sorina Grasso,15564,47693,0.326337198,ALP
+64,Gabrielle Williams,Incumbent,Australian Labor Party - Victorian Branch,Dandenong,NA,Gabrielle Williams,21677,42695,0.507717531,ALP
+65,Kevin Gibson,,Australian Labor Party - Victorian Branch,Eildon,NA,Jane Judd,12284,44742,0.274551875,ALP
+66,Vicki Ward,Incumbent,Australian Labor Party - Victorian Branch,Eltham,NA,Vicki Ward,19509,45351,0.430177945,ALP
+67,Kat Theodosis,Open,Australian Labor Party - Victorian Branch,Essendon,NA,Danny Pearson,17196,43628,0.394150546,ALP
+68,Michaela Settle,Incumbent,Australian Labor Party - Victorian Branch,Eureka,NA,Michaela Settle,18531,48544,0.381736157,ALP
+69,Julian Kelly,,Australian Labor Party - Victorian Branch,Euroa,NA,Angela Tough,12840,44673,0.287421933,ALP
+70,Analise Sherlock,,Australian Labor Party - Victorian Branch,Evelyn,NA,Lorna Dent,14277,45919,0.31091705,ALP
+71,Katie Hall,Incumbent,Australian Labor Party - Victorian Branch,Footscray,NA,Katie Hall,17387,41994,0.414035338,ALP
+72,Paul Edbrooke,Incumbent,Australian Labor Party - Victorian Branch,Frankston,NA,Paul Edbrooke,16595,42264,0.392650956,ALP
+73,Christine Couzens,Incumbent,Australian Labor Party - Victorian Branch,Geelong,NA,Christine Couzens,20754,46680,0.444601542,ALP
+74,Sonny Stephens,,Australian Labor Party - Victorian Branch,Gippsland East,NA,Stephen Richardson,7191,44204,0.162677586,ALP
+75,Amy Barry-Macaulay,,Australian Labor Party - Victorian Branch,Gippsland South,NA,Denise Ryan,9920,44717,0.221839569,ALP
+76,John Mullahy,Incumbent,Australian Labor Party - Victorian Branch,Glen Waverley,NA,John Mullahy,18153,46196,0.3929561,ALP
+77,Iwan Walters,Incumbent,Australian Labor Party - Victorian Branch,Greenvale,NA,Iwan Walters,15628,41638,0.375330227,ALP
+78,Paul Mercurio,Incumbent,Australian Labor Party - Victorian Branch,Hastings,NA,Paul Mercurio,15361,43601,0.352308433,ALP
+79,Clive Crosby,,Australian Labor Party - Victorian Branch,Hawthorn,NA,John Kennedy,9799,45488,0.215419451,ALP
+80,Anthony Carbines,Incumbent,Australian Labor Party - Victorian Branch,Ivanhoe,NA,Anthony Carbines,17333,42135,0.411368221,ALP
+81,Ros Spence,Incumbent,Australian Labor Party - Victorian Branch,Kalkallo,NA,Ros Spence,21531,43474,0.495261536,ALP
+82,David Sun,,Australian Labor Party - Victorian Branch,Kew,NA,Lucy Skelton,9896,44959,0.220111657,ALP
+83,Luba Grigorovitch,Incumbent,Australian Labor Party - Victorian Branch,Kororoit,NA,Luba Grigorovitch,17468,44056,0.39649537,ALP
+84,Ella George,Incumbent,Australian Labor Party - Victorian Branch,Lara,NA,Ella George,19635,42189,0.465405674,ALP
+85,Sarah Connolly,Incumbent,Australian Labor Party - Victorian Branch,Laverton,NA,Sarah Connolly,17026,40281,0.422680668,ALP
+86,Sue Pavlovich,,Australian Labor Party - Victorian Branch,Lowan,NA,Mick Monaghan,8554,45909,0.186325121,ALP
+87,Annette Death,Open,Australian Labor Party - Victorian Branch,Macedon,NA,Mary-Anne Thomas,17234,43563,0.395610954,ALP
+88,Peter Martin,,Australian Labor Party - Victorian Branch,Malvern,NA,Darren Natale,10686,41937,0.254810788,ALP
+89,Davydd Griffiths,,Australian Labor Party - Victorian Branch,Melbourne,NA,Rebecca Thistleton,13033,44004,0.29617762,ALP
+90,Broden Borg,Open,Australian Labor Party - Victorian Branch,Melton,NA,Steve Mcghie,14193,42335,0.335254518,ALP
+91,Stella Zigouras,,Australian Labor Party - Victorian Branch,Mildura,NA,Stella Zigouras,2483,41236,0.060214376,ALP
+92,Elizabeth Nealy,Open,Australian Labor Party - Victorian Branch,Mill Park,NA,Lily D'ambrosio,18857,40308,0.467822765,ALP
+93,Daniela De Martino,Incumbent,Australian Labor Party - Victorian Branch,Monbulk,NA,Daniela De Martino,15071,43860,0.343616051,ALP
+94,Tim Richardson,Incumbent,Australian Labor Party - Victorian Branch,Mordialloc,NA,Tim Richardson,19398,46094,0.420835684,ALP
+95,Kerry Macdonald,,Australian Labor Party - Victorian Branch,Mornington,NA,Georgia Fowler,9246,43885,0.210687023,ALP
+96,Tracie Lund,,Australian Labor Party - Victorian Branch,Morwell,NA,Kate Maxfield,13601,46787,0.290700408,ALP
+97,Eden Foster,Incumbent,Australian Labor Party - Victorian Branch,Mulgrave,NA,Daniel Andrews,19365,41574,0.46579593,ALP
+98,Christine Grundy,,Australian Labor Party - Victorian Branch,Murray Plains,NA,Damien Hurrell,7543,42826,0.176131322,ALP
+99,Jannette Langley,,Australian Labor Party - Victorian Branch,Narracan,NA,NA,NA,NA,0.21,ALP
+100,Belinda Wilson,Incumbent,Australian Labor Party - Victorian Branch,Narre Warren North,NA,Belinda Wilson,19350,44972,0.430267722,ALP
+101,Stefan Koomen,,Australian Labor Party - Victorian Branch,Narre Warren South,NA,Gary Maas,20562,46208,0.444987881,ALP
+102,Surbhi Snowball,,Australian Labor Party - Victorian Branch,Nepean,NA,Chris Brayne,13308,43519,0.305797468,ALP
+103,Ben Carroll,Incumbent,Australian Labor Party - Victorian Branch,Niddrie,NA,Ben Carroll,18567,45005,0.412554161,ALP
+104,Kat Theophanous,Incumbent,Australian Labor Party - Victorian Branch,Northcote,NA,Kat Theophanous,17303,45087,0.383769157,ALP
+105,Steve Dimopoulos,Incumbent,Australian Labor Party - Victorian Branch,Oakleigh,NA,Steve Dimopoulos,19778,45910,0.43079939,ALP
+106,Jennifer Smith,,Australian Labor Party - Victorian Branch,Ovens Valley,NA,Zuvele Leschen,8369,42491,0.196959356,ALP
+107,Alessandra Soliven,Open,Australian Labor Party - Victorian Branch,Pakenham,NA,Emma Vulin,13151,41956,0.313447421,ALP
+108,Anthony Cianflone,Incumbent,Australian Labor Party - Victorian Branch,Pascoe Vale,NA,Anthony Cianflone,15611,42522,0.367127605,ALP
+109,Mathew Hilakari,Incumbent,Australian Labor Party - Victorian Branch,Point Cook,NA,Mathew Hilakari,15657,43547,0.359542563,ALP
+110,Hutch Hussein,,Australian Labor Party - Victorian Branch,Polwarth,NA,Hutch Hussein,13484,47951,0.281203729,ALP
+111,Meghan Hopper,,Australian Labor Party - Victorian Branch,Prahran,NA,Wesa Chau,10421,40466,0.257524836,ALP
+112,Nathan Lambert,Incumbent,Australian Labor Party - Victorian Branch,Preston,NA,Nathan Lambert,14999,43249,0.346805706,ALP
+113,Sarah McKenzie,,Australian Labor Party - Victorian Branch,Richmond,NA,Lauren O'dwyer,13037,41112,0.31710936,ALP
+114,Rachel Halse,,Australian Labor Party - Victorian Branch,Ringwood,NA,Will Fowles,17851,47429,0.376373105,ALP
+115,Martha Haylett,Incumbent,Australian Labor Party - Victorian Branch,Ripon,NA,Martha Haylett,16321,45452,0.359082109,ALP
+116,Muhammad Shahbaz,,Australian Labor Party - Victorian Branch,Rowville,NA,Mannie Kaur Verma,14283,45439,0.314333502,ALP
+117,Anastasia Sagris-Desmond,,Australian Labor Party - Victorian Branch,Sandringham,NA,Bettina Prescott,10426,42211,0.246997228,ALP
+118,Cayla Fin,,Australian Labor Party - Victorian Branch,Shepparton,NA,Liam Cowan,3285,43964,0.074720226,ALP
+119,Rebecca Thistleton,Open,Australian Labor Party - Victorian Branch,South Barwon,NA,Darren Cheeseman,19969,46821,0.426496657,ALP
+120,Andrew Govanstone,,Australian Labor Party - Victorian Branch,South-West Coast,NA,Kylie Gaston,9640,48219,0.199921193,ALP
+121,Natalie Suleyman,Incumbent,Australian Labor Party - Victorian Branch,St Albans,NA,Natalie Suleyman,15094,39354,0.383544239,ALP
+122,Josh Bull,Incumbent,Australian Labor Party - Victorian Branch,Sunbury,NA,Josh Bull,16253,40326,0.403040222,ALP
+123,Uros Rasic,Open,Australian Labor Party - Victorian Branch,Sydenham,NA,Natalie Hutchins,18978,47256,0.401599797,ALP
+124,Dylan Wight,Incumbent,Australian Labor Party - Victorian Branch,Tarneit,NA,Dylan Wight,18173,41924,0.433474859,ALP
+125,Bronwyn Halfpenny,Incumbent,Australian Labor Party - Victorian Branch,Thomastown,NA,Bronwyn Halfpenny,19396,40580,0.477969443,ALP
+126,Rebecca Paterson,,Australian Labor Party - Victorian Branch,Warrandyte,NA,Naomi Oakley,14946,46657,0.320337784,ALP
+127,Juliana Addison,Incumbent,Australian Labor Party - Victorian Branch,Wendouree,NA,Juliana Addison,20059,44571,0.450045994,ALP
+128,John Lister,Incumbent,Australian Labor Party - Victorian Branch,Werribee,NA,Tim Pallas,17512,42759,0.409551206,ALP
+129,Melissa Horne,Incumbent,Australian Labor Party - Victorian Branch,Williamstown,NA,Melissa Horne,16173,40852,0.39589249,ALP
+130,Lauren Kathage,Incumbent,Australian Labor Party - Victorian Branch,Yan Yean,NA,Lauren Kathage,16328,41894,0.389745548,ALP
+135,Tony Vainoras,,Citizens Party,Bentleigh,NA,NA,NA,NA,0.035,OTH
+136,Scott Dowling,,Citizens Party,Berwick,NA,NA,NA,NA,0.035,OTH
+137,Mazen Yohanna,,Citizens Party,Greenvale,NA,NA,NA,NA,0.035,OTH
+138,Brenton Carbins,,Citizens Party,Polwarth,NA,NA,NA,NA,0.035,OTH
+131,Daryle Calder,,Climate Action Now,Footscray,NA,NA,NA,NA,0.035,OTH
+132,Stuart Lawrence,,Climate Action Now,Pascoe Vale,NA,NA,NA,NA,0.035,OTH
+133,Nicholas Wong,,Climate Action Now,Prahran,NA,NA,NA,NA,0.035,OTH
+134,Simon Dower,,Climate Action Now,Preston,NA,NA,NA,NA,0.035,OTH
+139,Enid Uwimana,,Family First Victoria,Ashwood,NA,Keith Geyer,847,46275,0.01830362,OTHR
+140,Ben Cauneac,,Family First Victoria,Bass,NA,Martin Verhagen,1164,44539,0.026134399,OTHR
+141,Gary Coombes,,Family First Victoria,Bayswater,NA,Gary Coombes,1397,45111,0.030968057,OTHR
+142,Guy Manuell,,Family First Victoria,Bellarine,NA,Guy Manuell,1033,49309,0.020949522,OTHR
+143,Evette Pepper,,Family First Victoria,Benambra,NA,Janelle Stratton,815,43234,0.018850904,OTHR
+144,Des John,,Family First Victoria,Bendigo East,NA,Evelyn Keetelaar,1362,47752,0.028522366,OTHR
+145,Christos Harisopoulos,,Family First Victoria,Bendigo West,NA,Steve Serpell,1704,42649,0.039954043,OTHR
+146,Vincenzo De Paolis,,Family First Victoria,Berwick,NA,Joel Van Der Horst,1488,46164,0.032232909,OTHR
+147,Peter Fagg,,Family First Victoria,Box Hill,NA,Gary Ong,809,45991,0.017590398,OTHR
+148,Barry Vincent,,Family First Victoria,Brighton,NA,Nick Sciola,558,42982,0.012982179,OTHR
+149,Russell Wilson,,Family First Victoria,Broadmeadows,NA,Bienne Tam,1611,38978,0.041331007,OTHR
+150,Bradley Harvey,,Family First Victoria,Bulleen,NA,Jason Stokes,1014,45285,0.02239152,OTHR
+151,Rae Rancie,,Family First Victoria,Bundoora,NA,Ethan Jones,1294,42545,0.030414855,OTHR
+152,Geneviève Gilbert,,Family First Victoria,Caulfield,NA,Lynne Edwell,557,42057,0.013243931,OTHR
+153,Shane Foreman,,Family First Victoria,Cranbourne,NA,Bradley Harvey,2249,44056,0.051048665,OTHR
+154,Nofoao Thomas,,Family First Victoria,Croydon,NA,Dan Nebauer,2051,47693,0.043004214,OTHR
+155,Jacqueline Harvey,,Family First Victoria,Dandenong,NA,Audrey Harmse,2719,42695,0.063684272,OTHR
+156,Joshua Mosely,,Family First Victoria,Eildon,NA,Tim Lacey,1437,44742,0.032117474,OTHR
+157,Ian Maxwell Harkness,,Family First Victoria,Eureka,NA,Adrian Garcia,1233,48544,0.025399637,OTHR
+158,Moussa Taouk,,Family First Victoria,Euroa,NA,Paul Bachelor,1494,44673,0.033443019,OTHR
+159,Michelle O'Brien,,Family First Victoria,Evelyn,NA,Jeanette Dobson,2318,45919,0.050480193,OTHR
+160,Ana Flores,,Family First Victoria,Footscray,NA,Russell Muir,838,41994,0.019955232,OTHR
+161,Peter Nicholes,,Family First Victoria,Frankston,NA,Richard Brown,1083,42264,0.025624645,OTHR
+162,Maria Bengtsson,,Family First Victoria,Geelong,NA,Madeleine Parker-Hill,2051,46680,0.043937446,OTHR
+163,Alison Waters,,Family First Victoria,Gippsland East,NA,Carl John Fechner,1068,44204,0.024160709,OTHR
+164,Anna Dobie,,Family First Victoria,Glen Waverley,NA,Kristeen Huisman,972,46196,0.021040783,OTHR
+165,Michael Titheridge,,Family First Victoria,Greenvale,NA,Maria Bengtsson,2778,41638,0.066717902,OTHR
+166,Adam Nicoll,,Family First Victoria,Hawthorn,NA,Ken Triantafillis,408,45488,0.008969399,OTHR
+167,Renuka Casonato,,Family First Victoria,Ivanhoe,NA,Sarah Hayward,1216,42135,0.028859618,OTHR
+168,Jeanette Dobson,,Family First Victoria,Kalkallo,NA,Das Sayer,2457,43474,0.056516539,OTHR
+169,Ann Seeley,,Family First Victoria,Kew,NA,Ann Seeley,751,44959,0.016704108,OTHR
+170,Nick Patterson,,Family First Victoria,Kororoit,NA,Melanie Milutinovic,2326,44056,0.052796441,OTHR
+171,Tina Uwizeyimana,,Family First Victoria,Lara,NA,Steve Rankine,1775,42189,0.042072578,OTHR
+172,Jo Garcia,,Family First Victoria,Laverton,NA,David Fry,1353,40281,0.033589037,OTHR
+173,Lee-Ann Elmes,,Family First Victoria,Lowan,NA,Robert Coleman,1573,45909,0.034263434,OTHR
+174,Bernadette Mayne,,Family First Victoria,Macedon,NA,Chris Mccormack,791,43563,0.018157611,OTHR
+175,Marlene West,,Family First Victoria,Melton,NA,Richard Brunt,946,42335,0.022345577,OTHR
+176,Joselyne Ntahomvukiye,,Family First Victoria,Mildura,NA,Brad Stratton,560,41236,0.013580367,OTHR
+177,Kath Van Der End,,Family First Victoria,Mill Park,NA,Craig Anderson,1891,40308,0.046913764,OTHR
+178,Craig Manners,,Family First Victoria,Monbulk,NA,David Higgins,1197,43860,0.027291382,OTHR
+179,Lily Potucek,,Family First Victoria,Mordialloc,NA,Patrick Lum,887,46094,0.019243285,OTHR
+180,Brendan Clarke,,Family First Victoria,Morwell,NA,Brendan Clarke,749,46787,0.01600872,OTHR
+181,Stewart Dobrzynski,,Family First Victoria,Mulgrave,NA,Jane Foreman,749,41574,0.018016068,OTHR
+182,Ewan McDonald,,Family First Victoria,Murray Plains,NA,Cameronmacpherson,2575,42826,0.060127026,OTHR
+183,Geoff Dethlefs,,Family First Victoria,Narracan,NA,NA,NA,NA,0.029,OTHR
+184,Cristina Emmanuel,,Family First Victoria,Narre Warren North,NA,Christine Elkins,1530,44972,0.034021169,OTHR
+185,Alan Currie,,Family First Victoria,Narre Warren South,NA,Jacqueline Harvey,2495,46208,0.053994979,OTHR
+186,Mike Brown,,Family First Victoria,Nepean,NA,Janny Dijkman,638,43519,0.014660263,OTHR
+187,George Theodorou,,Family First Victoria,Niddrie,NA,Joanne Garcia,1096,45005,0.02435285,OTHR
+188,Richard Cimbaro,,Family First Victoria,Northcote,NA,Kathrine Ashton,408,45087,0.009049172,OTHR
+189,Matthew Grinter,,Family First Victoria,Oakleigh,NA,Edward Sok,904,45910,0.019690699,OTHR
+190,Carol Norton-Smith,,Family First Victoria,Ovens Valley,NA,Anna Wise,1403,42491,0.033018757,OTHR
+191,Kathrine Ashton,,Family First Victoria,Pascoe Vale,NA,Richard Cimbaro,1080,42522,0.025398617,OTHR
+192,Keith Meure,,Family First Victoria,Point Cook,NA,Carolyn Cronkwright,1496,43547,0.034353687,OTHR
+193,Vince Colla,,Family First Victoria,Polwarth,NA,Hollie Hunter,1166,47951,0.02431649,OTHR
+194,Julio Valencia,,Family First Victoria,Preston,NA,Raouf Soliman,885,43249,0.020462901,OTHR
+195,Elaine Huang,,Family First Victoria,Ringwood,NA,Richard Griffith-Jones,1396,47429,0.029433469,OTHR
+196,Mark McGrath,,Family First Victoria,Ripon,NA,Craig George,1316,45452,0.028953621,OTHR
+197,Fiona Dobrzynski,,Family First Victoria,Rowville,NA,Stephen Burgess,1433,45439,0.031536786,OTHR
+198,Alison White,,Family First Victoria,Shepparton,NA,Alison White,877,43964,0.019948139,OTHR
+199,Alan Barron,,Family First Victoria,South Barwon,NA,Alan Barron,1338,46821,0.028576921,OTHR
+200,Tamhas Buchan,,Family First Victoria,South-West Coast,NA,Chris Brunt,924,48219,0.019162571,OTHR
+201,Alex Hakizimana,,Family First Victoria,St Albans,NA,Russell Walton,1038,39354,0.026375972,OTHR
+202,Elmer Batres,,Family First Victoria,Sunbury,NA,Charles Pace,1445,40326,0.035832961,OTHR
+203,Nancy Croes,,Family First Victoria,Sydenham,NA,Marvet Tawadros,2818,47256,0.059632639,OTHR
+204,Horizana Niyongabire,,Family First Victoria,Tarneit,NA,Thomas Jeffrey,1977,41924,0.04715676,OTHR
+205,Rob Rancie,,Family First Victoria,Thomastown,NA,Colleen Mcnamara,2571,40580,0.063356333,OTHR
+206,Ruth Byrne,,Family First Victoria,Wendouree,NA,Ian Harkness,1616,44571,0.036256759,OTHR
+207,Matt Emerson,,Family First Victoria,Werribee,NA,Matthew Emerson,964,42759,0.022544961,OTHR
+208,Bruce O'Regan,,Family First Victoria,Williamstown,NA,Joshua Mosely,675,40852,0.016523059,OTHR
+209,James Hall,,Family First Victoria,Yan Yean,NA,James Hall,1284,41894,0.03064878,OTHR
+210,Kristina Hess,,FINE,Footscray,NA,NA,NA,NA,0.035,OTH
+211,Clive Pilley,,FINE,Northcote,NA,NA,NA,NA,0.035,OTH
+212,Kerry Haupt,,FINE,Pascoe Vale,NA,NA,NA,NA,0.035,OTH
+213,Tim Date,,FINE,Preston,NA,NA,NA,NA,0.035,OTH
+215,Daniel Lewis,,Free Palestine,Footscray,NA,NA,NA,NA,0.035,OTH
+216,Hannah Kafel,,Free Palestine,Northcote,NA,NA,NA,NA,0.035,OTH
+217,Amanda Hickey,,Free Palestine,Pascoe Vale,NA,NA,NA,NA,0.035,OTH
+218,Daniel Jones,,Free Palestine,Prahran,NA,NA,NA,NA,0.035,OTH
+219,Mark Bryant,,Free Palestine,Preston,NA,NA,NA,NA,0.035,OTH
+214,Morgan Jonas,,Freedom Party,Prahran,NA,NA,NA,NA,0.035,OTH
+221,Adrian William King,,Independent,Albert Park,NA,NA,NA,NA,0.035,OTH
+220,Georgie Dragwidge,,Independent,Albert Park,NA,Georgie Dragwidge,2294,40506,0.056633585,OTH
+222,Hitendra K. Joshi,,Independent,Ashwood,NA,NA,NA,NA,0.035,OTH
+224,Mathew Clarke,,Independent,Bayswater,NA,NA,NA,NA,0.035,OTH
+225,Kate Lockhart,,Independent,Bellarine,NA,NA,NA,NA,0.035,OTH
+226,Lachie McKeeman,,Independent,Benambra,NA,Jacqui Hawkins,13038,43234,0.30156821,OTH
+227,Kristie Hoskins,,Independent,Bendigo East,NA,NA,NA,NA,0.035,OTH
+228,Liz Wright,,Independent,Bendigo East,NA,NA,NA,NA,0.035,OTH
+229,David John,,Independent,Berwick,NA,NA,NA,NA,0.035,OTH
+230,Heena Sinha Cheung,,Independent,Box Hill,NA,NA,NA,NA,0.035,OTH
+234,John Casley,,Independent,Brighton,NA,John Casley,251,42982,0.005839654,OTH
+237,Mohamad El Youssef,,Independent,Broadmeadows,NA,NA,NA,NA,0.035,OTH
+239,Mohamad Elmustapha,,Independent,Broadmeadows,NA,Mohamad Elmustapha,1316,38978,0.033762635,OTH
+240,Jack Amanatidis,,Independent,Brunswick,NA,NA,NA,NA,0.035,OTH
+242,Mel Yuan,,Independent,Brunswick,NA,NA,NA,NA,0.035,OTH
+244,Amanda Paliouras,,Independent,Bulleen,NA,NA,NA,NA,0.035,OTH
+246,Greg Rublee,,Independent,Bulleen,NA,NA,NA,NA,0.035,OTH
+248,Melissa Murphy-Webster,,Independent,Bundoora,NA,Eric Koelmeyer,408,42545,0.009589846,OTH
+249,Yaakov (Kovi) Ziv Shroot,,Independent,Caulfield,NA,Nomi Kaltmann,2643,42057,0.062843284,OTH
+250,Caroline White,,Independent,Clarinda,NA,Caroline White,3167,43041,0.073581004,OTH
+252,David Vanderwolf,,Independent,Croydon,NA,NA,NA,NA,0.035,OTH
+253,Arshad Ali Khan,,Independent,Dandenong,NA,NA,NA,NA,0.035,OTH
+255,Tom Ward,,Independent,Eildon,NA,Robert Thornton,459,44742,0.010258817,OTH
+254,Tom Ward,,Independent,Eildon,NA,Kammy Cordner Hunt,581,44742,0.012985562,OTH
+256,Ava Adams,,Independent,Essendon,NA,NA,NA,NA,0.035,OTH
+257,Anab Mohamud,,Independent,Essendon,NA,NA,NA,NA,0.035,OTH
+258,Oscar Yildiz,,Independent,Essendon,NA,NA,NA,NA,0.035,OTH
+259,Steven Venditti-Taylor,,Independent,Eureka,NA,NA,NA,NA,0.035,OTH
+262,Belinda Zivkovic,,Independent,Eureka,NA,NA,NA,NA,0.2,OTH
+265,Catherine Cumming,,Independent,Footscray,NA,NA,NA,NA,0.035,OTH
+266,Hai Dinh,,Independent,Footscray,NA,NA,NA,NA,0.035,OTH
+267,Marcus Ibrahim,,Independent,Footscray,NA,NA,NA,NA,0.035,OTH
+268,Jess Marsh,,Independent,Footscray,NA,NA,NA,NA,0.035,OTH
+274,Henry Kelsall,,Independent,Frankston,NA,Henry Kelsall,369,42264,0.008730835,OTH
+269,Chrysten Abraham,,Independent,Frankston,NA,NA,NA,NA,0.035,OTH
+272,Nicola Barry,,Independent,Frankston,NA,NA,NA,NA,0.035,OTH
+275,Phillip Schuhmann,,Independent,Gippsland South,NA,NA,NA,NA,0.035,OTH
+276,Hassan Said,,Independent,Greenvale,NA,NA,NA,NA,0.035,OTH
+277,Yehya Zoughaib,,Independent,Greenvale,NA,NA,NA,NA,0.035,OTH
+278,Jason Smart,,Independent,Hastings,NA,NA,NA,NA,0.035,OTH
+279,Shima Ibuki,,Independent,Hawthorn,NA,Melissa Lowe,8851,45488,0.19457879,OTHT
+280,Dora Bergman,,Independent,Ivanhoe,NA,NA,NA,NA,0.035,OTH
+281,Michelle Kennedy,,Independent,Ivanhoe,NA,NA,NA,NA,0.035,OTH
+282,Rebeca Islam,,Independent,Kalkallo,NA,NA,NA,NA,0.035,OTH
+285,Finlay Davis,,Independent,Kew,NA,Finlay Davis,158,44959,0.003514313,OTH
+288,Man Liang,,Independent,Kew,NA,NA,NA,NA,0.035,OTH
+293,Sophie Torney,,Independent,Kew,NA,Sophie Torney,9200,44959,0.204630886,OTHT
+294,Kieran Butler,,Independent,Lowan,NA,NA,NA,NA,0.035,OTH
+295,Dom Bonanno,,Independent,Macedon,NA,NA,NA,NA,0.035,OTH
+296,Michael Seton,,Independent,Macedon,NA,NA,NA,NA,0.035,OTH
+297,Christina Zigouras,,Independent,Malvern,NA,NA,NA,NA,0.035,OTH
+298,Rowan Tuckfield,,Independent,Melbourne,NA,NA,NA,NA,0.035,OTH
+299,Mohamed Yusuf,,Independent,Melbourne,NA,NA,NA,NA,0.035,OTH
+311,Jason Spencer Perera,,Independent,Melton,NA,Jason Spencer Perera,130,42335,0.003070745,OTH
+303,M.D. Omor Faruq,,Independent,Melton,NA,NA,NA,NA,0.035,OTH
+304,Jason Fraser,,Independent,Melton,NA,NA,NA,NA,0.035,OTH
+312,Aidan McLindon,,Independent,Mill Park,NA,NA,NA,NA,0.035,OTH
+315,Adrian Maher,,Independent,Mornington,NA,NA,NA,NA,0.035,OTH
+314,Melissa Goffin,,Independent,Mornington,NA,Kate Lardner,9432,43885,0.214925373,OTHT
+322,Ian Cook,,Independent,Mulgrave,NA,Ian Cook,NA,NA,0.163,OTHR
+324,Scott Watson,,Independent,Narre Warren South,NA,NA,NA,NA,0.035,OTH
+325,Kim Robbins,,Independent,Nepean,NA,NA,NA,NA,0.035,OTH
+328,Joseph Toscano,,Independent,Nepean,NA,NA,NA,NA,0.035,OTH
+331,Sam Sfameni,,Independent,Niddrie,NA,NA,NA,NA,0.035,OTH
+332,Ian Hillman,,Independent,Northcote,NA,NA,NA,NA,0.035,OTH
+334,Steve Manning,,Independent,Ovens Valley,NA,NA,NA,NA,0.035,OTH
+336,Stephanie Davies,,Independent,Pakenham,NA,NA,NA,NA,0.035,OTH
+338,Raymond French,,Independent,Pakenham,NA,NA,NA,NA,0.035,OTH
+340,Lucas Ogden,,Independent,Pakenham,NA,NA,NA,NA,0.035,OTH
+344,Alan Menadue,,Independent,Prahran,NA,Alan Menadue,449,40466,0.011095735,OTH
+345,Zheng Chin,,Independent,Preston,NA,NA,NA,NA,0.035,OTH
+347,Will Fowles,,Independent,Preston,NA,NA,NA,NA,0.035,OTH
+349,Christine Maynard,,Independent,Richmond,NA,NA,NA,NA,0.035,OTH
+350,David Meyer,,Independent,Richmond,NA,NA,NA,NA,0.035,OTH
+351,Prue Cutts,,Independent,Ringwood,NA,NA,NA,NA,0.035,OTH
+354,Bernard Quince,,Independent,Ripon,NA,Bernard Quince,312,45452,0.006864384,OTH
+352,Trevor Scott Andrei,,Independent,Ripon,NA,NA,NA,NA,0.035,OTH
+356,Lou Costa,,Independent,Shepparton,NA,NA,NA,NA,0.035,OTH
+357,Johnson Varkey,,Independent,Shepparton,NA,NA,NA,NA,0.035,OTH
+358,Ron Nelson,,Independent,South Barwon,NA,NA,NA,NA,0.035,OTH
+359,Kerry Janten,,Independent,St Albans,NA,NA,NA,NA,0.035,OTH
+361,"Steve ""Jack"" Medcraft",,Independent,Sunbury,NA,NA,NA,NA,0.035,OTH
+363,Maria Kerr,,Independent,Sydenham,NA,NA,NA,NA,0.035,OTH
+364,Ashleigh Vandenberg,,Independent,Sydenham,NA,NA,NA,NA,0.035,OTH
+369,Aijaz Moinuddin,,Independent,Tarneit,NA,Aijaz Moinuddin,534,41924,0.012737334,OTH
+366,Rahima Ibrahim Ahmed,,Independent,Tarneit,NA,NA,NA,NA,0.035,OTH
+368,SM Zaberul Islam,,Independent,Tarneit,NA,NA,NA,NA,0.035,OTH
+371,Monica Sharma Raizada,,Independent,Werribee,NA,NA,NA,NA,0.035,OTH
+375,Tony Briffa,,Independent,Williamstown,NA,NA,NA,NA,0.035,OTH
+376,Naomi Hubbard,,Labour DLP,Bayswater,NA,Thomas Dolan,948,45111,0.02101483,OTH
+377,Sue-Ellen McGrath,,Labour DLP,Box Hill,NA,Paul Dean,1083,45991,0.023548085,OTH
+378,Segar Nadarajah,,Labour DLP,Glen Waverley,NA,Scott Marsh,1856,46196,0.040176639,OTH
+379,Ross McPhee,,Labour DLP,Morwell,NA,NA,NA,NA,0.035,OTH
+380,Domenic Mete,,Labour DLP,Niddrie,NA,Holly Kruse,1172,45005,0.026041551,OTH
+381,Jesse Hamalainen,,Labour DLP,Pakenham,NA,Sarasadat Sarkeshik,666,41956,0.015873773,OTH
+382,Paul Kelly,,Labour DLP,Point Cook,NA,Daniel Hamman,1369,43547,0.031437298,OTH
+383,Christopher William Norton,,Labour DLP,Ringwood,NA,Gary Ryan,1684,47429,0.035505703,OTH
+384,Ronald Skruzny,,Labour DLP,Ripon,NA,NA,NA,NA,0.035,OTH
+385,John Stafford,,Labour DLP,Sunbury,NA,Peter Bayliss,1317,40326,0.032658831,OTH
+386,Brandon Sinclair,,Labour DLP,Sydenham,NA,Jakueline Radovani,1917,47256,0.040566277,OTH
+387,Jeremy Orchard,,Labour DLP,Werribee,NA,Kathryn Breakwell,767,42759,0.017937744,OTH
+411,Harley Mackenzie,,Legalise Cannabis Victoria,Carrum,NA,NA,NA,NA,0.035,OTH
+412,Liam Urquiola,,Legalise Cannabis Victoria,Cranbourne,NA,NA,NA,NA,0.035,OTH
+413,Jeff Knipe,,Legalise Cannabis Victoria,Frankston,NA,NA,NA,NA,0.035,OTH
+414,Renee Thompson,,Legalise Cannabis Victoria,Mordialloc,NA,NA,NA,NA,0.035,OTH
+415,Martin Leahy,,Legalise Cannabis Victoria,Narre Warren North,NA,NA,NA,NA,0.035,OTH
+416,Andrew Cook,,Liberal,Albert Park,NA,Lauren Sherson,11659,40506,0.287833901,LNP
+417,Theo Zographos,,Liberal,Ashwood,NA,Asher Judah,16618,46275,0.359113992,LNP
+418,Rochelle Halstead,,Liberal,Bass,NA,Aaron Brown,12482,44539,0.4079,LNP
+419,David Kitchen,,Liberal,Bayswater,NA,Nick Wakeling,15174,45111,0.336370287,LNP
+420,Callum Whitehead,,Liberal,Bellarine,NA,Donnie Grigau,15617,49309,0.316717029,LNP
+421,Steve Martin,Open,Liberal,Benambra,NA,Bill Tilley,17658,43234,0.408428552,LNP
+422,Tynan Putt,,Liberal,Bentleigh,NA,Debbie Taylor-Haynes,16401,46528,0.352497421,LNP
+423,Brad Battin,Incumbent,Liberal,Berwick,NA,Brad Battin,20031,46164,0.43390954,LNP
+424,Sally Houguet,,Liberal,Box Hill,NA,Nicole Ta-Ei Werner,15593,45991,0.339044596,LNP
+425,James Newbury,Incumbent,Liberal,Brighton,NA,James Newbury,18791,42982,0.437183007,LNP
+426,Baris Duzova,,Liberal,Broadmeadows,NA,Baris Duzova,8044,38978,0.206372826,LNP
+427,John Margelis,,Liberal,Brunswick,NA,Minh Quan Nguyen,4723,45178,0.104542034,LNP
+428,Matthew Guy,Incumbent,Liberal,Bulleen,NA,Matthew Guy,20645,45285,0.455890471,LNP
+429,Chris Parr,,Liberal,Bundoora,NA,Sahil Tomar,11167,42545,0.262475026,LNP
+430,Jeff Shelley,,Liberal,Carrum,NA,Bec Buchanan,13141,45469,0.289010095,LNP
+431,David Southwick,Incumbent,Liberal,Caulfield,NA,David Southwick,18088,42057,0.430082983,LNP
+432,John Paganis,,Liberal,Clarinda,NA,Anthony Richardson,11593,43041,0.269347831,LNP
+433,Gino Tripodi,,Liberal,Cranbourne,NA,Jagdeep Singh,11230,44056,0.254902851,LNP
+434,Toby Wooldridge,Open,Liberal,Croydon,NA,David Hodgett,19605,47693,0.411066614,LNP
+435,William Billings,,Liberal,Dandenong,NA,Karen Broadley,8475,42695,0.198500995,LNP
+436,Cindy McLeish,Incumbent,Liberal,Eildon,NA,Cindy Mcleish,20119,44742,0.44966698,LNP
+437,Paul Byrnes,,Liberal,Eltham,NA,Jason Mcclintock,15615,45351,0.344314348,LNP
+438,Tommy Le Deux,,Liberal,Essendon,NA,Angelo Baronessa,12331,43628,0.282639589,LNP
+439,Emma Muir,,Liberal,Eureka,NA,Paul Tatchell,14320,48544,0.294990112,LNP
+440,Bridget Vallence,Incumbent,Liberal,Evelyn,NA,Bridget Vallence,20385,45919,0.443933884,LNP
+441,Tim Chang,,Liberal,Footscray,NA,Emete Joesika,7214,41994,0.171786446,LNP
+442,Bree Ambry,,Liberal,Frankston,NA,Michael O'reilly,11762,42264,0.278298315,LNP
+443,Andy Pobjoy,,Liberal,Geelong,NA,James Bennett-Hullin,12194,46680,0.261225364,LNP
+444,Jacky Sun,,Liberal,Glen Waverley,NA,Neil Angus,17941,46196,0.388366958,LNP
+445,Jim Overend,,Liberal,Greenvale,NA,Usman Ghani,9568,41638,0.229790096,LNP
+446,Frank Schiefler,,Liberal,Hastings,NA,Briony Hutton,16415,43601,0.376482191,LNP
+447,John Pesutto,Incumbent,Liberal,Hawthorn,NA,John Pesutto,18728,45488,0.411712979,LNP
+448,Oscar Lopez Rios,,Liberal,Ivanhoe,NA,Bernadette Khoury,12566,42135,0.298231874,LNP
+449,Eddie Dadisho,,Liberal,Kalkallo,NA,Bikram Singh,9154,43474,0.210562635,LNP
+450,Jess Wilson,Incumbent,Liberal,Kew,NA,Jess Wilson,19321,44959,0.429747103,LNP
+451,Jack Chakoma,,Liberal,Kororoit,NA,John Fletcher,9801,44056,0.22246686,LNP
+452,Tim Beddoe,,Liberal,Lara,NA,Ralph Krein,8460,42189,0.200526204,LNP
+453,Ghada Noune,,Liberal,Laverton,NA,Raja Reddy,8233,40281,0.204389166,LNP
+454,Kate Kendall,,Liberal,Macedon,NA,Dominic Bonanno,12463,43563,0.286091408,LNP
+455,Amelia Hamer,Open,Liberal,Malvern,NA,Michael O'brien,21438,41937,0.511195364,LNP
+456,Rafael Camillo,,Liberal,Melbourne,NA,George Palackalody,7522,44004,0.170939006,LNP
+457,Jarrod Bingham,,Liberal,Melton,NA,Graham Watt,9155,42335,0.216251329,LNP
+458,Joel Drysdale,,Liberal,Mill Park,NA,Paige Yap,9797,40308,0.243053488,LNP
+459,Clare Fitzmaurice,,Liberal,Monbulk,NA,Gareth Ward,12327,43860,0.281053352,LNP
+460,Paul O'Halloran,,Liberal,Mordialloc,NA,Phillip Pease,13829,46094,0.300017356,LNP
+461,Chris Crewther,Incumbent,Liberal,Mornington,NA,Chris Crewther,17910,43885,0.408112111,LNP
+462,Charles Tran,,Liberal,Mulgrave,NA,Michael Piastrino,6528,41574,0.157021215,LNP
+463,Wayne Farnham,Incumbent,Liberal,Narracan,NA,NA,NA,NA,0.45,LNP
+464,Shemane Nathanielsz,,Liberal,Narre Warren North,NA,Timothy Dragan,11291,44972,0.251067331,LNP
+465,Norliah Peterson,,Liberal,Narre Warren South,NA,Annette Samuel,12280,46208,0.265754848,LNP
+466,Anthony Marsh,Incumbent,Liberal,Nepean,NA,Sam Groth,19614,43519,0.450699694,LNP
+467,Samantha Byrne,,Liberal,Niddrie,NA,Alan Youhana,14344,45005,0.318720142,LNP
+468,Lynda Awad,,Liberal,Northcote,NA,Stewart Todhunter,5205,45087,0.115443476,LNP
+469,Martin Jung,,Liberal,Oakleigh,NA,Jim Grivokostopoulos,12848,45910,0.279851884,LNP
+470,Radmila Dyson,,Liberal,Pakenham,NA,David Farrelly,12605,41956,0.300433788,LNP
+471,Rohit Taggar,,Liberal,Pascoe Vale,NA,Tom Wright,8461,42522,0.198979352,LNP
+472,Raja Reddy,,Liberal,Point Cook,NA,Angela Newhouse,9651,43547,0.221622615,LNP
+473,Richard Riordan,Incumbent,Liberal,Polwarth,NA,Richard Riordan,19540,47951,0.407499322,LNP
+474,Rachel Westaway,Incumbent,Liberal,Prahran,NA,Matthew Lucas,12198,40466,0.301438244,LNP
+475,Hamza Al Katranji,,Liberal,Preston,NA,Amanda Paliouras,6883,43249,0.159148188,LNP
+476,Charles Aponso,,Liberal,Richmond,NA,Lucas Moon,7456,41112,0.181358241,LNP
+477,Nick McGowan,,Liberal,Ringwood,NA,Cynthia Watson,15467,47429,0.326108499,LNP
+478,Megan Read,,Liberal,Ripon,NA,Louise Staley,15305,45452,0.336728857,LNP
+479,Max Williams,Open,Liberal,Rowville,NA,Kim Wells,17600,45439,0.387332468,LNP
+480,Brad Rowswell,Incumbent,Liberal,Sandringham,NA,Brad Rowswell,18783,42211,0.444978797,LNP
+481,Libby Pettit,,Liberal,South Barwon,NA,Andrew Katos,14516,46821,0.310031823,LNP
+482,Roma Britnell,Incumbent,Liberal,South-West Coast,NA,Roma Britnell,19517,48219,0.404757461,LNP
+483,Rob Dunstan,,Liberal,St Albans,NA,Maria Kerr,9066,39354,0.230370483,LNP
+484,Simmone Cottom,,Liberal,Sunbury,NA,Simmone Cottom,11895,40326,0.294970986,LNP
+485,Nathalie Moussi,,Liberal,Sydenham,NA,Joseph Cullia,12661,47256,0.26792365,LNP
+486,Venkat Ram Upparlapalle,,Liberal,Tarneit,NA,Preet Singh,10438,41924,0.248974335,LNP
+487,Belinda Stojcevski,,Liberal,Thomastown,NA,Gurdawar Singh,9003,40580,0.221858058,LNP
+488,Nicole Werner,Incumbent,Liberal,Warrandyte,NA,Ryan Smith,21344,46657,0.457466189,LNP
+489,Gav Ronan,,Liberal,Wendouree,NA,Samantha Mcintosh,12548,44571,0.281528348,LNP
+490,Reece Clark,,Liberal,Werribee,NA,Mia Shaw,9779,42759,0.228700391,LNP
+491,Paul Lindemann,,Liberal,Williamstown,NA,Daria Kellander,10928,40852,0.267502203,LNP
+492,Amanda Dow,,Liberal,Yan Yean,NA,Richard Welch,13361,41894,0.318923951,LNP
+388,Tim Quilty,,Libertarian,Benambra,NA,Dean Rossiter,804,43234,0.018596475,OTH
+389,Ethelyn King,,Libertarian,Berwick,NA,NA,NA,NA,0.035,OTH
+390,Anthony Hain,,Libertarian,Brighton,NA,NA,NA,NA,0.035,OTH
+391,Trevor Smith,,Libertarian,Carrum,NA,NA,NA,NA,0.035,OTH
+392,Liam Roche,,Libertarian,Clarinda,NA,NA,NA,NA,0.035,OTH
+393,Craig Baird,,Libertarian,Cranbourne,NA,NA,NA,NA,0.035,OTH
+394,Nathan Schwab,,Libertarian,Croydon,NA,NA,NA,NA,0.035,OTH
+395,Jordan Forte,,Libertarian,Dandenong,NA,Tham Turner,961,42695,0.02250849,OTH
+396,Steven Marasea,,Libertarian,Eltham,NA,NA,NA,NA,0.035,OTH
+397,David Segal,,Libertarian,Malvern,NA,NA,NA,NA,0.035,OTH
+398,Rob McCathie,,Libertarian,Melbourne,NA,NA,NA,NA,0.035,OTH
+399,Rachel Versteegen,,Libertarian,Mordialloc,NA,NA,NA,NA,0.035,OTH
+400,Fotini Theodossopoulou,,Libertarian,Mulgrave,NA,NA,NA,NA,0.035,OTH
+401,Joshua Utoyo,,Libertarian,Narre Warren North,NA,Stephen Matulec,1325,44972,0.029462777,OTH
+402,Lydia Denker,,Libertarian,Narre Warren South,NA,Christine Skrobo,1212,46208,0.026229224,OTH
+403,Jim Penman,,Libertarian,Northcote,NA,Anthony Cave,530,45087,0.011755051,OTH
+404,Julian Fidge,,Libertarian,Ovens Valley,NA,Julian Fidge,2995,42491,0.070485515,OTH
+405,Kate Hands,,Libertarian,Pakenham,NA,NA,NA,NA,0.035,OTH
+406,Bernadette Gray,,Libertarian,Richmond,NA,NA,NA,NA,0.035,OTH
+407,Jeff Barry,,Libertarian,Ripon,NA,NA,NA,NA,0.035,OTH
+408,Scott Robson,,Libertarian,Rowville,NA,NA,NA,NA,0.035,OTH
+409,Caleb Schwab,,Libertarian,Warrandyte,NA,NA,NA,NA,0.035,OTH
+410,Troy Cheers,,Libertarian,Yan Yean,NA,NA,NA,NA,0.035,OTH
+504,Tammy Lindrum,,Pauline Hanson's One Nation,Albert Park,NA,NA,NA,NA,0.004170808,ON
+505,Steven Mitchell,,Pauline Hanson's One Nation,Ashwood,NA,NA,NA,NA,0.006420314,ON
+506,Nikole Schellekens,,Pauline Hanson's One Nation,Bass,NA,NA,NA,NA,0.053711453,ON
+507,Kayte Bleakney,,Pauline Hanson's One Nation,Bayswater,NA,NA,NA,NA,0.037095334,ON
+508,Ross McRae,,Pauline Hanson's One Nation,Bellarine,NA,NA,NA,NA,0.042442679,ON
+509,Kellie Sheppard,,Pauline Hanson's One Nation,Benambra,NA,NA,NA,NA,0.061183256,ON
+510,Cheryl Hawken,,Pauline Hanson's One Nation,Bendigo East,NA,Ben Mihail,2597,47752,0.054385157,ON
+511,Ellen Morgan,,Pauline Hanson's One Nation,Bendigo West,NA,NA,NA,NA,0.059714128,ON
+512,Herbert Lonsing,,Pauline Hanson's One Nation,Bentleigh,NA,NA,NA,NA,0.021659926,ON
+513,Michael Piastrino,,Pauline Hanson's One Nation,Berwick,NA,NA,NA,NA,0.0248626,ON
+514,Jamie Baker,,Pauline Hanson's One Nation,Box Hill,NA,NA,NA,NA,0.017442337,ON
+515,Alexander Fagan,,Pauline Hanson's One Nation,Brighton,NA,NA,NA,NA,0.006257214,ON
+516,Ethan Keirs,,Pauline Hanson's One Nation,Broadmeadows,NA,NA,NA,NA,0.031674581,ON
+517,Adam Helman,,Pauline Hanson's One Nation,Brunswick,NA,NA,NA,NA,0.025715444,ON
+518,Mahdi Athari,,Pauline Hanson's One Nation,Bulleen,NA,NA,NA,NA,0.018258208,ON
+519,Bruce Whalley,,Pauline Hanson's One Nation,Bundoora,NA,NA,NA,NA,0.029023814,ON
+520,Joshua Mathews,,Pauline Hanson's One Nation,Carrum,NA,NA,NA,NA,0.042341936,ON
+521,Michael Abelman,,Pauline Hanson's One Nation,Caulfield,NA,NA,NA,NA,0.017206483,ON
+522,Gavin Bain,,Pauline Hanson's One Nation,Clarinda,NA,NA,NA,NA,0.026612911,ON
+523,Andrew Hirst,,Pauline Hanson's One Nation,Cranbourne,NA,NA,NA,NA,0.039267691,ON
+524,Glenn Brindley,,Pauline Hanson's One Nation,Croydon,NA,NA,NA,NA,0.044958794,ON
+525,Glenda Wright,,Pauline Hanson's One Nation,Dandenong,NA,NA,NA,NA,0.030571963,ON
+526,Tim Barber,,Pauline Hanson's One Nation,Eildon,NA,NA,NA,NA,0.050567521,ON
+527,Jessie Weatherley,,Pauline Hanson's One Nation,Eltham,NA,NA,NA,NA,0.020411875,ON
+528,John Barnes,,Pauline Hanson's One Nation,Essendon,NA,NA,NA,NA,0.026478041,ON
+529,Paul Ballinger,,Pauline Hanson's One Nation,Eureka,NA,NA,NA,NA,0.058685647,ON
+530,Steve Campbell,,Pauline Hanson's One Nation,Euroa,NA,NA,NA,NA,0.056661151,ON
+531,Daniel Killey,,Pauline Hanson's One Nation,Evelyn,NA,NA,NA,NA,0.030861359,ON
+532,Alexander Lopez,,Pauline Hanson's One Nation,Footscray,NA,NA,NA,NA,0.022437573,ON
+533,Paul Stafford,,Pauline Hanson's One Nation,Frankston,NA,NA,NA,NA,0.053477873,ON
+534,John De Lorenzo,,Pauline Hanson's One Nation,Geelong,NA,NA,NA,NA,0.04320257,ON
+535,Steve Goodman,,Pauline Hanson's One Nation,Gippsland East,NA,NA,NA,NA,0.059414463,ON
+536,Bianca Wilkie,,Pauline Hanson's One Nation,Gippsland South,NA,NA,NA,NA,0.055139934,ON
+537,Brad Cox,,Pauline Hanson's One Nation,Glen Waverley,NA,NA,NA,NA,0.007250885,ON
+538,Chris Moore,,Pauline Hanson's One Nation,Greenvale,NA,NA,NA,NA,0.040445144,ON
+539,Peter Angelico,,Pauline Hanson's One Nation,Hastings,NA,NA,NA,NA,0.040086791,ON
+540,Paul Pribilovics,,Pauline Hanson's One Nation,Hawthorn,NA,NA,NA,NA,0.009759285,ON
+541,Wayne Hutchinson,,Pauline Hanson's One Nation,Ivanhoe,NA,NA,NA,NA,0.024572262,ON
+542,Troy Steans,,Pauline Hanson's One Nation,Kalkallo,NA,NA,NA,NA,0.025360021,ON
+543,David Laird,,Pauline Hanson's One Nation,Kew,NA,NA,NA,NA,0.000664341,ON
+544,Seva Melnikov,,Pauline Hanson's One Nation,Kororoit,NA,NA,NA,NA,0.017079231,ON
+545,Steven Spyros,,Pauline Hanson's One Nation,Lara,NA,NA,NA,NA,0.039646633,ON
+546,Rufo Paredes,,Pauline Hanson's One Nation,Laverton,NA,NA,NA,NA,0.01753033,ON
+547,Andrew Partridge,,Pauline Hanson's One Nation,Lowan,NA,NA,NA,NA,0.060322283,ON
+548,Damien Parolin,,Pauline Hanson's One Nation,Macedon,NA,Amanda Evezard,1511,43563,0.034685398,ON
+549,Edward Bode,,Pauline Hanson's One Nation,Malvern,NA,NA,NA,NA,0.004582896,ON
+550,Phillip Courtis,,Pauline Hanson's One Nation,Melbourne,NA,NA,NA,NA,0.008649049,ON
+551,Matthew Katselis,,Pauline Hanson's One Nation,Melton,NA,NA,NA,NA,0.037483962,ON
+552,Guy Cooper,,Pauline Hanson's One Nation,Mildura,NA,NA,NA,NA,0.052827832,ON
+553,Arthur Tsoutsoulis,,Pauline Hanson's One Nation,Mill Park,NA,NA,NA,NA,0.031794473,ON
+554,Adrian Dowell,,Pauline Hanson's One Nation,Monbulk,NA,NA,NA,NA,0.023794081,ON
+555,Nadia Ticehurst,,Pauline Hanson's One Nation,Mordialloc,NA,NA,NA,NA,0.028021108,ON
+556,Ashli Beards,,Pauline Hanson's One Nation,Mornington,NA,NA,NA,NA,0.02193958,ON
+557,Casey Murphy,,Pauline Hanson's One Nation,Morwell,NA,Allan Hicken,2648,46787,0.056596918,ON
+558,Cody Rebbechi,,Pauline Hanson's One Nation,Mulgrave,NA,NA,NA,NA,0.021692824,ON
+559,Garner Smith,,Pauline Hanson's One Nation,Murray Plains,NA,NA,NA,NA,0.058935398,ON
+560,Ben Lucas,,Pauline Hanson's One Nation,Narracan,NA,NA,NA,NA,0.06,ON
+561,Sebastian Crutchfield,,Pauline Hanson's One Nation,Narre Warren North,NA,NA,NA,NA,0.035178459,ON
+562,Trevor Hammond,,Pauline Hanson's One Nation,Narre Warren South,NA,NA,NA,NA,0.032617384,ON
+563,Darren Hercus,,Pauline Hanson's One Nation,Nepean,NA,NA,NA,NA,0.039234991,ON
+564,Jason Taverna,,Pauline Hanson's One Nation,Niddrie,NA,NA,NA,NA,0.03090121,ON
+565,Christopher Bradbury,,Pauline Hanson's One Nation,Northcote,NA,NA,NA,NA,0.030078411,ON
+566,Brooke Carter,,Pauline Hanson's One Nation,Oakleigh,NA,NA,NA,NA,0.013799868,ON
+567,James Rouel,,Pauline Hanson's One Nation,Ovens Valley,NA,NA,NA,NA,0.05666695,ON
+568,Warren Pickering,,Pauline Hanson's One Nation,Pakenham,NA,Angela Siladji,1321,41956,0.031485366,ON
+569,Rosemarie Pauline Ganci,,Pauline Hanson's One Nation,Pascoe Vale,NA,NA,NA,NA,0.02658775,ON
+570,Cameron Reid,,Pauline Hanson's One Nation,Point Cook,NA,NA,NA,NA,0.012564809,ON
+571,Anna Malcolm,,Pauline Hanson's One Nation,Polwarth,NA,NA,NA,NA,0.050673257,ON
+572,Shaun Virsu,,Pauline Hanson's One Nation,Prahran,NA,NA,NA,NA,0.0072328,ON
+573,Franco Guardiani,,Pauline Hanson's One Nation,Preston,NA,NA,NA,NA,0.03690455,ON
+574,Harrison Rindfleish,,Pauline Hanson's One Nation,Richmond,NA,NA,NA,NA,0.015345443,ON
+575,John O'Connor,,Pauline Hanson's One Nation,Ringwood,NA,NA,NA,NA,0.02839182,ON
+576,Donna Buxton,,Pauline Hanson's One Nation,Ripon,NA,NA,NA,NA,0.060158853,ON
+577,Bradley Watt,,Pauline Hanson's One Nation,Rowville,NA,NA,NA,NA,0.020850417,ON
+578,Anthony Blight,,Pauline Hanson's One Nation,Sandringham,NA,NA,NA,NA,0.015409479,ON
+579,Phillip Bryant,,Pauline Hanson's One Nation,Shepparton,NA,NA,NA,NA,0.053652025,ON
+580,Josh Geard,,Pauline Hanson's One Nation,South Barwon,NA,NA,NA,NA,0.028175992,ON
+581,Richard Hughes,,Pauline Hanson's One Nation,South-West Coast,NA,NA,NA,NA,0.059539173,ON
+582,John Cowell,,Pauline Hanson's One Nation,St Albans,NA,NA,NA,NA,0.028144051,ON
+583,Elita Dabrowski,,Pauline Hanson's One Nation,Sunbury,NA,NA,NA,NA,0.030900543,ON
+584,Joh Bauch,,Pauline Hanson's One Nation,Sydenham,NA,NA,NA,NA,0.030806457,ON
+585,Walter Villagonzalo,,Pauline Hanson's One Nation,Tarneit,NA,NA,NA,NA,0.019144398,ON
+586,Nadia Anthony,,Pauline Hanson's One Nation,Thomastown,NA,NA,NA,NA,0.035453107,ON
+587,Mark Burnside,,Pauline Hanson's One Nation,Warrandyte,NA,NA,NA,NA,0.00598412,ON
+588,Stuart Robinson,,Pauline Hanson's One Nation,Wendouree,NA,NA,NA,NA,0.063411311,ON
+589,Paul Pateras,,Pauline Hanson's One Nation,Werribee,NA,NA,NA,NA,0.021397996,ON
+590,Catherine Loughnan,,Pauline Hanson's One Nation,Williamstown,NA,NA,NA,NA,0.020510134,ON
+591,Jeremy Johnson,,Pauline Hanson's One Nation,Yan Yean,NA,NA,NA,NA,0.027443878,ON
+592,Ricky Muir,,"Shooters, Fishers & Farmers Vic",Gippsland East,NA,Ricky Muir,2460,44204,0.055651072,OTH
+593,Krzysztof Wojtkowski,,"Shooters, Fishers & Farmers Vic",Ripon,NA,Luke Smith,3606,45452,0.079336443,OTH
+594,Dom Williams,,Socialist Alliance,Bellarine,NA,NA,NA,NA,0.035,OTH
+595,Sue Bolton,,Socialist Alliance,Broadmeadows,NA,NA,NA,NA,0.035,OTH
+596,Brenden Grull,,Socialist Alliance,Geelong,NA,NA,NA,NA,0.035,OTH
+597,Sarah Hathway,,Socialist Alliance,Lara,NA,NA,NA,NA,0.035,OTH
+598,Jacob Andrewartha,,Socialist Alliance,Pascoe Vale,NA,NA,NA,NA,0.035,OTH
+599,Freya Hedley,,Socialist Alliance,South Barwon,NA,NA,NA,NA,0.035,OTH
+600,Sonya Semmens,,The Greens,Albert Park,NA,Kim Samiotis,8178,40506,0.201896015,GRN
+601,Tim Randall,,The Greens,Ashwood,NA,Peter Morgan,6612,46275,0.142884927,GRN
+602,Sophie Thorn,,The Greens,Bass,NA,Callum Bugbird,3369,44539,0.075641573,GRN
+603,Jess Kennedy,,The Greens,Bayswater,NA,Nadia Sirninger Rankin,3151,45111,0.069849926,GRN
+604,Mitch Pope,,The Greens,Bellarine,NA,Rachel Semmens,5537,49309,0.112291874,GRN
+605,Graham Parton,,The Greens,Benambra,NA,Luke Brady,1592,43234,0.036822871,GRN
+606,Michael Tolhurst,,The Greens,Bendigo East,NA,Michael James Tolhurst,3944,47752,0.082593399,GRN
+607,Liza Shaw,,The Greens,Bendigo West,NA,James Searle,4634,42649,0.108654365,GRN
+608,Claire Proctor,,The Greens,Bentleigh,NA,Alana Galli-Mcrostie,4845,46528,0.104130846,GRN
+609,Roshan De Silva,,The Greens,Berwick,NA,Hayley Perry,4297,46164,0.093081189,GRN
+610,Aaron Qin,,The Greens,Box Hill,NA,Joanne Shan,6267,45991,0.136265791,GRN
+611,Ebony Bain,,The Greens,Brighton,NA,Sarah Dekiere,5680,42982,0.132148341,GRN
+612,Maryam Nasim,,The Greens,Broadmeadows,NA,Joe Aguilus,2908,38978,0.074606188,GRN
+613,Adam Pulford,Open,The Greens,Brunswick,NA,Tim Read,18959,45178,0.419651158,GRN
+614,Tomas Lightbody,,The Greens,Bulleen,NA,Kellie Stafford,4576,45285,0.101048912,GRN
+615,Nina Laitala,,The Greens,Bundoora,NA,Julie O'brien,5311,42545,0.12483253,GRN
+616,Zoe Pegrum,,The Greens,Carrum,NA,Jayde Lillico,3282,45469,0.072181046,GRN
+617,Angel Dolejsi,,The Greens,Caulfield,NA,Rachel Iampolski,6447,42057,0.153291961,GRN
+618,Conor Boyd-Eedle,,The Greens,Clarinda,NA,Jessamine Moffett,3227,43041,0.074975024,GRN
+619,Annalise Mercer,,The Greens,Cranbourne,NA,Kiran Vempati,2282,44056,0.051797712,GRN
+620,Lini Fernando,,The Greens,Croydon,NA,Brendan Powell,4940,47693,0.103579142,GRN
+621,Catherine D'Arcy,,The Greens,Dandenong,NA,Matthew Kirwan,3215,42695,0.075301558,GRN
+622,Talia Gulpilil,,The Greens,Eildon,NA,Wil Mikelsons,4753,44742,0.106231282,GRN
+623,Rachel Busbridge,,The Greens,Eltham,NA,Alex Grimes,5897,45351,0.130030209,GRN
+624,James Williams,,The Greens,Essendon,NA,Jared Prentis,6344,43628,0.145411204,GRN
+625,Sam McColl,,The Greens,Eureka,NA,Sam Mccoll,4887,48544,0.100671556,GRN
+626,Alysia Regan,,The Greens,Euroa,NA,James Bennett,2245,44673,0.050254068,GRN
+627,Andrew Henley,,The Greens,Evelyn,NA,Andrew Henley,4052,45919,0.08824234,GRN
+628,Elena Pereyra,,The Greens,Footscray,NA,Elena Pereyra,9045,41994,0.215387913,GRN
+629,Katie Goulas,,The Greens,Frankston,NA,Emily Green,5060,42264,0.119723642,GRN
+630,Emilie Flynn,,The Greens,Geelong,NA,Aleisha Smith,6849,46680,0.146722365,GRN
+631,Ash Munro,,The Greens,Gippsland East,NA,Nissa Ling,2691,44204,0.060876844,GRN
+632,Zave Evans,,The Greens,Gippsland South,NA,Jay Tiziani-Simpson,3538,44717,0.079119798,GRN
+633,Toyo White,,The Greens,Glen Waverley,NA,Steph Partridge,4279,46196,0.092627067,GRN
+634,Declan McGinness,,The Greens,Greenvale,NA,Cristina Santa-Isabel,2194,41638,0.052692252,GRN
+635,Isaac Willoughby,,The Greens,Hastings,NA,Paul Saunders,4118,43601,0.094447375,GRN
+636,Kylie Rocha,,The Greens,Hawthorn,NA,Nick Savage,4927,45488,0.108314281,GRN
+637,Nina Crawley,,The Greens,Ivanhoe,NA,Emily Bieber,7808,42135,0.185309125,GRN
+638,Payal Tiwari,,The Greens,Kalkallo,NA,Muhammad Nisar Ul Murtaza,2116,43474,0.04867277,GRN
+639,Jackie Carter,,The Greens,Kew,NA,Jackie Carter,3612,44959,0.080339865,GRN
+640,Joyce McDonald,,The Greens,Kororoit,NA,Ben Chester,2650,44056,0.060150717,GRN
+641,Theresa Slater,,The Greens,Lara,NA,Courtney Gardner,4473,42189,0.106022897,GRN
+642,Lucy Nguyen,,The Greens,Laverton,NA,Braishna Durzada,3496,40281,0.086790298,GRN
+643,Jeff Moran,,The Greens,Lowan,NA,Richard Lane,2575,45909,0.05608922,GRN
+644,Marley McRae McLeod,,The Greens,Macedon,NA,Marley Mcrae Mcleod,5214,43563,0.119688727,GRN
+645,Georgia Katsikis,,The Greens,Malvern,NA,Mitchell Fuller,6390,41937,0.152371414,GRN
+646,Ellen Sandell,Incumbent,The Greens,Melbourne,NA,Ellen Sandell,15855,44004,0.360308154,GRN
+647,Veronika Levchenkova,,The Greens,Melton,NA,Praise Morris,1711,42335,0.040415732,GRN
+648,Katie Clements,,The Greens,Mildura,NA,Katie Clements,894,41236,0.021680085,GRN
+649,Binoy Zacharias,,The Greens,Mill Park,NA,Chris Kearney,2761,40308,0.068497569,GRN
+650,Merran Blair,,The Greens,Monbulk,NA,Michael Ormsby,6255,43860,0.142612859,GRN
+651,Alex Breskin,,The Greens,Mordialloc,NA,Daniel Lessa,4526,46094,0.098190654,GRN
+652,Kai Titcher,,The Greens,Mornington,NA,Harry Sinclair,2677,43885,0.061000342,GRN
+653,Rochelle Hine,,The Greens,Morwell,NA,Rochelle Hine,1830,46787,0.039113429,GRN
+654,Paul J Schofield,,The Greens,Mulgrave,NA,Robert Lim,1930,41574,0.046423245,GRN
+655,Zoe Cook,,The Greens,Murray Plains,NA,John Brownstein,1560,42826,0.03642647,GRN
+656,Alyssa Weaver,,The Greens,Narracan,NA,NA,NA,NA,0.111,GRN
+657,Hayley Perry,,The Greens,Narre Warren North,NA,Laura Mclea,2809,44972,0.062461087,GRN
+658,Jill Nambu,,The Greens,Narre Warren South,NA,Susanna Moore,2836,46208,0.061374654,GRN
+659,Sianan Healy,,The Greens,Nepean,NA,Esther Gleixner,3576,43519,0.082171006,GRN
+660,Lana Nguyen,,The Greens,Niddrie,NA,Declan Mcginness,3117,45005,0.069258971,GRN
+661,Campbell Gome,,The Greens,Northcote,NA,Campbell Gome,12797,45087,0.283829042,GRN
+662,Hsiang-Han Hsieh,,The Greens,Oakleigh,NA,Hsiang-Han Hsieh,7278,45910,0.158527554,GRN
+663,Benjamin Gilbert,,The Greens,Ovens Valley,NA,Zoe Kromar,3625,42491,0.085312184,GRN
+664,Nasser Yawari,,The Greens,Pakenham,NA,Michelle Maibaum,2571,41956,0.061278482,GRN
+665,Angelica Panopoulos,,The Greens,Pascoe Vale,NA,Angelica Panopoulos,9034,42522,0.212454729,GRN
+666,Ponraj Krishna Pandi,,The Greens,Point Cook,NA,Shamsher Khan,2657,43547,0.061014536,GRN
+667,Jesse Holden,,The Greens,Polwarth,NA,Hilary Mcallister,7661,47951,0.159767262,GRN
+668,Angelica Di Camillo,,The Greens,Prahran,NA,Sam Hibbins,14286,40466,0.353037118,GRN
+669,Loki Sangarya,,The Greens,Preston,NA,Patchouli Paterson,6027,43249,0.139355823,GRN
+670,Gabrielle de Vietri,Incumbent,The Greens,Richmond,NA,Gabrielle De Vietri,13771,41112,0.334963028,GRN
+671,Amy Mills,,The Greens,Ringwood,NA,Reuben Steen,7105,47429,0.149802863,GRN
+672,Tim Drylie,,The Greens,Ripon,NA,Earl James,2524,45452,0.05553111,GRN
+673,Dave Massey,,The Greens,Rowville,NA,Angelica Di Camillo,3055,45439,0.067232994,GRN
+674,Timon Fotakis,,The Greens,Sandringham,NA,Alysia Regan,5949,42211,0.140934827,GRN
+675,Grace Verney,,The Greens,Shepparton,NA,Ian Christo,1056,43964,0.024019652,GRN
+676,Izzy Scherrer,,The Greens,South Barwon,NA,Genevieve Frances Dawson-Scott,5719,46821,0.122146046,GRN
+677,Silver Rose,,The Greens,South-West Coast,NA,Thomas Campbell,2457,48219,0.050955018,GRN
+678,Bao Huynh,,The Greens,St Albans,NA,Joel Bentley,2416,39354,0.061391472,GRN
+679,Lauren Granger-Brown,,The Greens,Sunbury,NA,Richard Burke,2459,40326,0.060978029,GRN
+680,Maggie Jane,,The Greens,Sydenham,NA,Maggie Ralph,2547,47256,0.053897918,GRN
+681,Rifai A Raheem,,The Greens,Tarneit,NA,Clare Miller,2883,41924,0.068767293,GRN
+682,Gavin Trewella,,The Greens,Thomastown,NA,Matt Sinapi,2557,40580,0.063011336,GRN
+683,Vanessa Muradian,,The Greens,Warrandyte,NA,Deepak Joshi,5283,46657,0.113230598,GRN
+684,Ellen Burns,,The Greens,Wendouree,NA,Ellen Burns,4386,44571,0.098404792,GRN
+685,Tushar Kumar,,The Greens,Werribee,NA,Jack Boddeke,2613,42759,0.061109942,GRN
+686,Ben Hocking,,The Greens,Williamstown,NA,Suzette Rodoreda,6013,40852,0.147189856,GRN
+687,Gufran Mohammed,,The Greens,Yan Yean,NA,Samantha Mason,2537,41894,0.060557598,GRN
+688,Andrew Lethlean,,The Nationals,Bendigo East,NA,NA,NA,NA,0.265,LNP
+689,David Hutchings,,The Nationals,Bendigo West,NA,NA,NA,NA,0.239,LNP
+690,Annabelle Cleeland,Incumbent,The Nationals,Euroa,NA,Annabelle Cleeland,13496,44673,0.4775,LNP
+691,Gemma Rendell,Open,The Nationals,Gippsland East,NA,Tim Bull,26737,44204,0.604854764,LNP
+692,Danny O'Brien,Incumbent,The Nationals,Gippsland South,NA,Danny O'brien,22566,44717,0.504640293,LNP
+693,Emma Kealy,Incumbent,The Nationals,Lowan,NA,Emma Kealy,25482,45909,0.555054564,LNP
+694,Jade Benham,Incumbent,The Nationals,Mildura,NA,Jade Benham,9868,41236,0.40225,LNP
+695,Martin Cameron,Incumbent,The Nationals,Morwell,NA,Martin Cameron,9902,46787,0.34525,LNP
+696,Brett Hosking,Open,The Nationals,Murray Plains,NA,Peter Walsh,24831,42826,0.57981133,LNP
+697,Tim McCurdy,Incumbent,The Nationals,Ovens Valley,NA,Tim Mccurdy,21057,42491,0.495563766,LNP
+698,Jo Armstrong,,The Nationals,Ripon,NA,NA,NA,NA,0.35,LNP
+699,Shane Sali,Open,The Nationals,Shepparton,NA,Kim O'keeffe,13242,43964,0.47,LNP
+493,Andualem Felate,,The Republican,Footscray,NA,NA,NA,NA,0.035,OTH
+494,Divya Pidi,,The Republican,Kororoit,NA,NA,NA,NA,0.035,OTH
+495,Suchithra Chittedi,,The Republican,Laverton,NA,NA,NA,NA,0.035,OTH
+496,Karthik Chittedi,,The Republican,Niddrie,NA,NA,NA,NA,0.035,OTH
+497,Kirti Alle,,The Republican,Point Cook,NA,NA,NA,NA,0.035,OTH
+498,Davinder Kaur,,The Republican,St Albans,NA,NA,NA,NA,0.035,OTH
+499,Bhasker Reddy Bethi,,The Republican,Sunbury,NA,NA,NA,NA,0.035,OTH
+500,Laxmi Lankala Kenderla,,The Republican,Sydenham,NA,NA,NA,NA,0.035,OTH
+501,Sindhu Sudhagani,,The Republican,Tarneit,NA,NA,NA,NA,0.035,OTH
+502,Sandhya Kayagurla,,The Republican,Werribee,NA,NA,NA,NA,0.035,OTH
+503,Sagar Reddy Yarra,,The Republican,Williamstown,NA,NA,NA,NA,0.035,OTH
+712,Colleen Bolger,,Victorian Socialists,Albert Park,NA,NA,NA,NA,0.035,OTHL
+713,Jacob van der Eynden,,Victorian Socialists,Ashwood,NA,NA,NA,NA,0.035,OTHL
+714,Chris Jobe,,Victorian Socialists,Bass,NA,NA,NA,NA,0.035,OTHL
+715,Alec Ferguson,,Victorian Socialists,Bayswater,NA,NA,NA,NA,0.035,OTHL
+716,Ronan Keogh,,Victorian Socialists,Bellarine,NA,NA,NA,NA,0.035,OTHL
+717,Alex Vangalen,,Victorian Socialists,Benambra,NA,NA,NA,NA,0.035,OTHL
+718,Denali Norsen,,Victorian Socialists,Bendigo East,NA,NA,NA,NA,0.035,OTHL
+719,Tayne Shalevski,,Victorian Socialists,Bendigo West,NA,NA,NA,NA,0.035,OTHL
+720,Liam Kruger,,Victorian Socialists,Bentleigh,NA,NA,NA,NA,0.035,OTHL
+721,Nalinda Amarasiri Gunawardana,,Victorian Socialists,Berwick,NA,NA,NA,NA,0.035,OTHL
+722,Saravina Afaj,,Victorian Socialists,Box Hill,NA,NA,NA,NA,0.035,OTHL
+723,Jessica Smith,,Victorian Socialists,Brighton,NA,NA,NA,NA,0.035,OTHL
+724,Mutullah Can Yolbulan,,Victorian Socialists,Broadmeadows,NA,Omar Hassan,2795,38978,0.071707117,OTHL
+725,Naomi Farmer,,Victorian Socialists,Brunswick,NA,Nahui Jimenez,3506,45178,0.077604144,OTHL
+726,Dimitrios Tafidis,,Victorian Socialists,Bulleen,NA,NA,NA,NA,0.035,OTHL
+727,Sagar Sanyal,,Victorian Socialists,Bundoora,NA,NA,NA,NA,0.035,OTHL
+728,Reema Ababneh,,Victorian Socialists,Carrum,NA,NA,NA,NA,0.035,OTHL
+729,Malak Ababneh,,Victorian Socialists,Caulfield,NA,NA,NA,NA,0.035,OTHL
+730,Kit Message,,Victorian Socialists,Clarinda,NA,NA,NA,NA,0.035,OTHL
+731,Reem Yunis,,Victorian Socialists,Cranbourne,NA,NA,NA,NA,0.035,OTHL
+732,Beth Grimshaw,,Victorian Socialists,Croydon,NA,NA,NA,NA,0.035,OTHL
+733,Jack McMahon,,Victorian Socialists,Dandenong,NA,NA,NA,NA,0.035,OTHL
+734,Dylan Little,,Victorian Socialists,Eildon,NA,NA,NA,NA,0.035,OTHL
+735,Maeve Riches,,Victorian Socialists,Eltham,NA,NA,NA,NA,0.035,OTHL
+736,Michal Kedem,,Victorian Socialists,Essendon,NA,Daniel Nair Dadich,1951,43628,0.044718988,OTHL
+737,Andy Raven,,Victorian Socialists,Eureka,NA,NA,NA,NA,0.035,OTHL
+738,Zoe Lyle,,Victorian Socialists,Euroa,NA,NA,NA,NA,0.035,OTHL
+739,James Scanlon,,Victorian Socialists,Evelyn,NA,NA,NA,NA,0.035,OTHL
+740,Jasmine Duff,,Victorian Socialists,Footscray,NA,Jorge Jorquera,3769,41994,0.089750917,OTHL
+741,Andrew Cheeseman,,Victorian Socialists,Frankston,NA,NA,NA,NA,0.035,OTHL
+742,Bree Vanderpol,,Victorian Socialists,Geelong,NA,NA,NA,NA,0.035,OTHL
+743,Amy Espeseth,,Victorian Socialists,Gippsland East,NA,NA,NA,NA,0.035,OTHL
+744,Lachie McGennisken,,Victorian Socialists,Gippsland South,NA,NA,NA,NA,0.035,OTHL
+745,Nicholas Siow,,Victorian Socialists,Glen Waverley,NA,NA,NA,NA,0.035,OTHL
+746,Kirill Smelov,,Victorian Socialists,Greenvale,NA,Mutullah Can Yolbulan,2582,41638,0.062010663,OTHL
+747,Michael Denman,,Victorian Socialists,Hastings,NA,NA,NA,NA,0.035,OTHL
+748,Tess McEnearney,,Victorian Socialists,Hawthorn,NA,NA,NA,NA,0.035,OTHL
+749,Ben Milne,,Victorian Socialists,Ivanhoe,NA,NA,NA,NA,0.035,OTHL
+750,Courtney Millett,,Victorian Socialists,Kalkallo,NA,Sergio Monsalve Tobon,1938,43474,0.044578369,OTHL
+751,Samantha Lincolne,,Victorian Socialists,Kew,NA,NA,NA,NA,0.035,OTHL
+752,Rayan Hassan,,Victorian Socialists,Kororoit,NA,Belle Gibson,2768,44056,0.062829127,OTHL
+753,Oliver Randall,,Victorian Socialists,Lara,NA,NA,NA,NA,0.035,OTHL
+754,Van Thanh Rudd,,Victorian Socialists,Laverton,NA,Catherine Robertson,2206,40281,0.054765274,OTHL
+755,Jos Downey,,Victorian Socialists,Lowan,NA,NA,NA,NA,0.035,OTHL
+756,Catherine Wilson,,Victorian Socialists,Macedon,NA,NA,NA,NA,0.035,OTHL
+757,Gavin Leonard,,Victorian Socialists,Malvern,NA,NA,NA,NA,0.035,OTHL
+758,Jordan van den Lamb,,Victorian Socialists,Melbourne,NA,Colleen Bolger,2323,44004,0.052790655,OTHL
+759,Daire Kelly,,Victorian Socialists,Melton,NA,NA,NA,NA,0.035,OTHL
+760,Renee Nayef,,Victorian Socialists,Mildura,NA,NA,NA,NA,0.035,OTHL
+761,Jesse Lambourn,,Victorian Socialists,Mill Park,NA,NA,NA,NA,0.035,OTHL
+762,Noah Briggs,,Victorian Socialists,Monbulk,NA,NA,NA,NA,0.035,OTHL
+763,Mahee Hossain,,Victorian Socialists,Mordialloc,NA,NA,NA,NA,0.035,OTHL
+764,Gene Brownlie,,Victorian Socialists,Mornington,NA,NA,NA,NA,0.035,OTHL
+765,Natalie Acreman,,Victorian Socialists,Morwell,NA,NA,NA,NA,0.035,OTHL
+766,Connor Buchanan,,Victorian Socialists,Mulgrave,NA,NA,NA,NA,0.035,OTHL
+767,Asyiqin Sanif,,Victorian Socialists,Murray Plains,NA,NA,NA,NA,0.035,OTHL
+768,Moss Page,,Victorian Socialists,Narracan,NA,NA,NA,NA,0.035,OTHL
+769,Lachlan McCracken,,Victorian Socialists,Narre Warren North,NA,NA,NA,NA,0.035,OTHL
+770,Bailey McCracken,,Victorian Socialists,Narre Warren South,NA,NA,NA,NA,0.035,OTHL
+771,Seth Willcocks,,Victorian Socialists,Nepean,NA,NA,NA,NA,0.035,OTHL
+772,Brendan Laws,,Victorian Socialists,Niddrie,NA,Brad Reich,966,45005,0.021464282,OTHL
+773,Kath Larkin,,Victorian Socialists,Northcote,NA,Kath Larkin,2776,45087,0.061569854,OTHL
+774,Rowdy Bugter,,Victorian Socialists,Oakleigh,NA,NA,NA,NA,0.035,OTHL
+775,Bronwyn Murphy,,Victorian Socialists,Ovens Valley,NA,NA,NA,NA,0.035,OTHL
+776,Stephanie Grigg,,Victorian Socialists,Pakenham,NA,NA,NA,NA,0.035,OTHL
+777,Yasemin Shamsili,,Victorian Socialists,Pascoe Vale,NA,Madaleine Hah,2228,42522,0.052396407,OTHL
+778,Taylor Laine,,Victorian Socialists,Point Cook,NA,Alex Mcaulay,1399,43547,0.032126208,OTHL
+779,Lula Tolley,,Victorian Socialists,Polwarth,NA,NA,NA,NA,0.035,OTHL
+780,Clayton Doueihi,,Victorian Socialists,Prahran,NA,NA,NA,NA,0.035,OTHL
+781,Serena Ashmore,,Victorian Socialists,Preston,NA,Steph Price,2458,43249,0.056833684,OTHL
+782,Chris Dite,,Victorian Socialists,Richmond,NA,Roz Ward,1828,41112,0.044463903,OTHL
+783,Jack Gardner,,Victorian Socialists,Ringwood,NA,NA,NA,NA,0.035,OTHL
+784,Taylah Brennan-Jones,,Victorian Socialists,Ripon,NA,NA,NA,NA,0.035,OTHL
+785,Lars Hiemstra,,Victorian Socialists,Rowville,NA,NA,NA,NA,0.035,OTHL
+786,Lauren Stevenson,,Victorian Socialists,Sandringham,NA,NA,NA,NA,0.035,OTHL
+787,Karen Hocking,,Victorian Socialists,Shepparton,NA,NA,NA,NA,0.035,OTHL
+788,Madilyn Gorman,,Victorian Socialists,South Barwon,NA,NA,NA,NA,0.035,OTHL
+789,Hera Sheppard,,Victorian Socialists,South-West Coast,NA,NA,NA,NA,0.035,OTHL
+790,Leanna Nguyen,,Victorian Socialists,St Albans,NA,Van Thanh Rudd,2367,39354,0.060146364,OTHL
+791,Adam Bremner,,Victorian Socialists,Sunbury,NA,James Gallagher,1164,40326,0.028864752,OTHL
+792,Shania Khan,,Victorian Socialists,Sydenham,NA,Hajar Chlihi,1977,47256,0.041835957,OTHL
+793,Leah Van Keulen,,Victorian Socialists,Tarneit,NA,Claudio Uribe,2072,41924,0.049422765,OTHL
+794,Priya Reddy,,Victorian Socialists,Thomastown,NA,Kelly Cvetkova,2873,40580,0.070798423,OTHL
+795,John Stanley,,Victorian Socialists,Warrandyte,NA,NA,NA,NA,0.035,OTHL
+796,Chris Meagher,,Victorian Socialists,Wendouree,NA,NA,NA,NA,0.035,OTHL
+797,Sue Munro,,Victorian Socialists,Werribee,NA,Sue Munro,1391,42759,0.032531163,OTHL
+798,Oskar Martin,,Victorian Socialists,Williamstown,NA,Julien Q. Macandili,1528,40852,0.03740331,OTHL
+799,Andrew Bell,,Victorian Socialists,Yan Yean,NA,NA,NA,NA,0.035,OTHL
+700,Minh Quan Nguyen,,West Party,Footscray,NA,NA,NA,NA,0.035,OTH
+701,Donna Southern,,West Party,Kororoit,NA,NA,NA,NA,0.035,OTH
+702,Emma Mendelsohn,,West Party,Laverton,NA,NA,NA,NA,0.035,OTH
+703,Hayden Legro,,West Party,Melton,NA,NA,NA,NA,0.035,OTH
+704,Brett Patrikeos,,West Party,Niddrie,NA,NA,NA,NA,0.035,OTH
+705,Mark Grech,,West Party,Point Cook,NA,NA,NA,NA,0.035,OTH
+706,Luan Walker,,West Party,St Albans,NA,NA,NA,NA,0.035,OTH
+707,Geoff Vine,,West Party,Sunbury,NA,NA,NA,NA,0.035,OTH
+708,Bruce Lancashire,,West Party,Sydenham,NA,NA,NA,NA,0.035,OTH
+709,Andrew Elsbury,,West Party,Tarneit,NA,NA,NA,NA,0.035,OTH
+710,Paul Hopper,,West Party,Werribee,NA,NA,NA,NA,0.035,OTH
+711,Gill Gannon,,West Party,Williamstown,NA,NA,NA,NA,0.035,OTH

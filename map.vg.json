@@ -1,0 +1,81 @@
+
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v6.json",
+  "width": 700,
+  "height": 800,
+  "data": {
+    "url": "VIC_STATE_ELECTORAL.json",
+    "format": {
+      "type": "topojson",
+      "feature": "VIC_STATE_ELECTORAL_POLYGON_shp"
+    }
+  },
+  "transform": [
+    {
+      "lookup": "properties.SE_PID",
+      "from": {
+        "data": {
+          "url": "electorate_mapping.csv",
+          "format": {"type": "csv"}
+        },
+        "key": "SE_PID",
+        "fields": ["Electorate"]
+      }
+    },
+    {
+      "lookup": "Electorate",
+      "from": {
+        "data": {
+          "url": "predictions.csv",
+          "format": {"type": "csv"}
+        },
+        "key": "Electorate",
+        "fields": ["ALP", "LNP", "GRN", "ON"]
+      }
+    }
+  ],
+  "projection": {
+    "type": "mercator",
+    "center": [145, -37],
+    "scale": 6500
+  },
+  "mark": {
+    "type": "geoshape",
+    "stroke": "white",
+    "strokeWidth": 0.5
+  },
+  "encoding": {
+    "color": {
+      "field": "ALP",
+      "type": "quantitative",
+      "scale": {
+        "scheme": "reds"
+      },
+      "legend": {
+        "title": "ALP first preference (%)"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "Electorate",
+        "type": "nominal",
+        "title": "Electorate"
+      },
+      {
+        "field": "ALP",
+        "type": "quantitative",
+        "title": "ALP (%)"
+      },
+      {
+        "field": "Liberal",
+        "type": "quantitative",
+        "title": "Liberal (%)"
+      },
+      {
+        "field": "Greens",
+        "type": "quantitative",
+        "title": "Greens (%)"
+      }
+    ]
+  }
+}
