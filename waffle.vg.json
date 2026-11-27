@@ -83,10 +83,16 @@
     "tooltip": [
 
       {
+        "field": "ProbWinParty",
+        "type": "nominal",
+        "title": "Party"
+      },
+        {
         "field": "PartySeats",
         "type": "quantitative",
-        "title": "Seats for party"
+        "title": "Seats"
       }
+      
     ]
   },
   "width": "container",
