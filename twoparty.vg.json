@@ -123,7 +123,8 @@
           {
             "field": "Probability",
             "type": "quantitative",
-            "title": "Original probability"
+            "title": "Two party-preferred vote",
+            "format": ".1%"
           }
         ]
       }
